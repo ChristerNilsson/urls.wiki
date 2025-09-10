@@ -12,4 +12,3 @@
   * [SRS wiki](https://christernilsson.github.io/SRS_wiki/)
   * [SSS](https://www.schacksallskapet.se/)
 * [SRS Wiki dev](https://github.com/ChristerNilsson/SRS_wiki/wiki/index)
-* [PARA](https://github.com/ChristerNilsson/PARA/wiki)
