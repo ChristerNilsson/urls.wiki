@@ -3,7 +3,7 @@
 * [Spel](https://github.com/ChristerNilsson/ubuntu/wiki/Spel)
 * [IQ](https://christernilsson.github.io/2024/036-IQ-generator/)
 * [Kalkylator](https://christernilsson.github.io/2023-008-Kalkyl/)
-* [Väder](https://wttr.in/Skarpnäck
+* [Väder](https://wttr.in/Skarpnäck)
 * Schack
   * [Performance Calculator](https://christernilsson.github.io/HugoLabServer/klubben/medlemmar/jan-christer-nilsson/performance_calculator/)
   * [Floating Berger](https://christernilsson.github.io/2025/013-FloatingBerger/)
