@@ -7,6 +7,7 @@
 * Schack
   * [Performance Calculator](https://christernilsson.github.io/HugoLabServer/klubben/medlemmar/jan-christer-nilsson/performance_calculator/)
   * [Floating Berger](https://christernilsson.github.io/FloatingBerger)
+  * [Floating vs Swiss](https://christernilsson.github.io/2025/021-FairPair-vs-Swiss/index.html)
   * [FairPair 2](https://christernilsson.github.io/FairPair2/)
   * [SRS](https://www.seniorschackstockholm.se/)
   * [SRS 3](https://christernilsson.github.io/HugoLabServer/)
