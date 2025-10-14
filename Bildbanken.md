@@ -8,6 +8,7 @@
   * [Årshjul](https://www.wasask.se/SSF.bildarkiv.medBB2.php)
   * [Bildarkivet](https://www.stockholmsschack.se/bildarkivet-information/)
     * [Hur man söker i BB1](https://www.wasask.se/SSF.bildarkiv.dokumentation_Version_2024.pdf)
+  * [Lathund för sökord BB1](https://www.wasask.se/SSF.bildarkiv_lathund_version_2021.pdf)
   * [Speciella sökord för BB2](https://www.wasask.se/SSF.bildarkiv.speciella.soekord.medBB2.version2.php)
 
 
