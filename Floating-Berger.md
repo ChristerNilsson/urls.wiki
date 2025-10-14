@@ -6,7 +6,7 @@
 ### Äldre länkar
 
 * [FairPair 2](https://christernilsson.github.io/FairPair2/)
-* [Floating vs Swiss](https://christernilsson.github.io/2025/021-FairPair-vs-Swiss) (pilarna och t)
+* [FairPair vs Swiss](https://christernilsson.github.io/2025/021-FairPair-vs-Swiss) (pilarna och t)
 
 ### FIDE
 
