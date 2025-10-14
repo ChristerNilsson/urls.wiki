@@ -10,7 +10,7 @@
 
 ### FIDE
 
-* [FIDE Ratinglist](https://christernilsson.github.io/FIDE-ratinglist)
 * [Sök upp ditt FIDE-id](https://christernilsson.github.io/FIDE-ratinglist/search)
+* [FIDE Ratinglist](https://christernilsson.github.io/FIDE-ratinglist)
 * [[FIDE kontrollsiffra]]
 
