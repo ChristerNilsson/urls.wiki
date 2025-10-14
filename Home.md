@@ -6,6 +6,7 @@
 * [Väder](https://wttr.in/Skarpnäck)
 * [Google Meet](https://meet.google.com)
 * Schack
+  * [[Bildbanken]]
   * [Performance Calculator](https://christernilsson.github.io/HugoLabServer/klubben/medlemmar/jan-christer-nilsson/performance_calculator/)
   * [Floating Berger](https://christernilsson.github.io/FloatingBerger)
   * [Floating vs Swiss](https://christernilsson.github.io/2025/021-FairPair-vs-Swiss) (pilarna och t)
