@@ -2,8 +2,8 @@
   * Detta är den senaste versionen. Snabbare. Bättre upplösning. Bildspel.
   * Utvecklad av Christer Nilsson. Open Source.
 * [Bildbanken 1](https://bildbanken.schack.se/)
-  * Undvik denna version. Den har många brister. Föråldrad.
-* LOAH:s systematiska översiktssidor för dig som vill bli länkdränkt:
+  * Originalversionen. Closed Source. BB2 ersätter denna på alla sätt.
+* Lars OA Hedlunds systematiska översiktssidor för dig som gillar hundratals länkar:
   * [Stockholmsschack](https://www.stockholmsschack.se/bilder/)
   * [Årshjul](https://www.wasask.se/SSF.bildarkiv.medBB2.php)
   * [Bildarkivet](https://www.stockholmsschack.se/bildarkivet-information/)
