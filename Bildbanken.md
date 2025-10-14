@@ -7,5 +7,6 @@
   * [Stockholmsschack](https://www.stockholmsschack.se/bilder/)
   * [Årshjul](https://www.wasask.se/SSF.bildarkiv.medBB2.php)
   * [Bildarkivet](https://www.stockholmsschack.se/bildarkivet-information/)
+    * [Hur man söker i BB1](https://www.wasask.se/SSF.bildarkiv.dokumentation_Version_2024.pdf)
 
 *Det finns en anledning till att Google 1 och Google 2 inte finns*
