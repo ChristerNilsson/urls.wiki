@@ -7,13 +7,7 @@
 * [Google Meet](https://meet.google.com)
 * Schack
   * [[Bildbanken]]
-  * [Performance Calculator](https://christernilsson.github.io/HugoLabServer/klubben/medlemmar/jan-christer-nilsson/performance_calculator/)
-  * [Floating Berger](https://christernilsson.github.io/FloatingBerger)
-  * [Floating vs Swiss](https://christernilsson.github.io/2025/021-FairPair-vs-Swiss) (pilarna och t)
-  * [FairPair 2](https://christernilsson.github.io/FairPair2/)
-  * [FIDE Ratinglist](https://christernilsson.github.io/FIDE-ratinglist)
-  * [FIDE Search](https://christernilsson.github.io/FIDE-ratinglist/search)
-  * [FIDE kontrollsiffra](https://chatgpt.com/s/t_68ee8d15b2508191b461f981e133a99b)
+  * [[Floating Berger]]
   * [SRS](https://www.seniorschackstockholm.se/)
   * [SRS 3](https://christernilsson.github.io/HugoLabServer/)
   * [SRS wiki](https://christernilsson.github.io/SRS_wiki/)
