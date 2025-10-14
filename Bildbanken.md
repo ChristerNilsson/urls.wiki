@@ -1,7 +1,10 @@
 ### [Bildbanken 2](https://storage.googleapis.com/bildbank2/index.html)
-  * Detta är den senaste versionen. Snabbare. Bättre upplösning. Bildspel.
-  * Utvecklad av Christer Nilsson. Open Source.
-
+  * Detta är den senaste versionen
+  * Snabbare
+  * Bättre upplösning
+  * Bildspel
+  * Open Source
+  * Utvecklad av Christer Nilsson
 
 #### [Bildbanken 1](https://bildbanken.schack.se/)
   * Originalversionen. Closed Source. BB2 ersätter denna på alla sätt.
