@@ -11,6 +11,7 @@
   * [Floating vs Swiss](https://christernilsson.github.io/2025/021-FairPair-vs-Swiss) (pilarna och t)
   * [FairPair 2](https://christernilsson.github.io/FairPair2/)
   * [FIDE Ratinglist](https://christernilsson.github.io/FIDE-ratinglist)
+  * [FIDE Search](https://christernilsson.github.io/FIDE-ratinglist/search)
   * [SRS](https://www.seniorschackstockholm.se/)
   * [SRS 3](https://christernilsson.github.io/HugoLabServer/)
   * [SRS wiki](https://christernilsson.github.io/SRS_wiki/)
