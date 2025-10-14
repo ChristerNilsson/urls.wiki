@@ -3,7 +3,7 @@
   * Utvecklad av Christer Nilsson. Open Source.
 
 
-### [Bildbanken 1](https://bildbanken.schack.se/)
+#### [Bildbanken 1](https://bildbanken.schack.se/)
   * Originalversionen. Closed Source. BB2 ersätter denna på alla sätt.
 * Lars OA Hedlunds systematiska översiktssidor. Varning: (95% av länkarna går till Bildbanken 1.)
   * [Stockholmsschack](https://www.stockholmsschack.se/bilder/)
