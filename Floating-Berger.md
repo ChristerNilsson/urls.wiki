@@ -9,4 +9,5 @@
 
 * [FIDE Ratinglist](https://christernilsson.github.io/FIDE-ratinglist)
 * [FIDE Search](https://christernilsson.github.io/FIDE-ratinglist/search)
-* [FIDE kontrollsiffra](https://chatgpt.com/s/t_68ee8d15b2508191b461f981e133a99b)
+* [[FIDE kontrollsiffra]]
+
