@@ -17,6 +17,7 @@
   * [Lathund för sökord BB1](https://www.wasask.se/SSF.bildarkiv_lathund_version_2021.pdf)
   * [Speciella sökord för BB2](https://www.wasask.se/SSF.bildarkiv.speciella.soekord.medBB2.version2.php)
   * [Speciella sökord - fraser för BB2](https://www.wasask.se/SSF.bildarkiv.speciella.soekord.fraser.medBB2.version2.php)
+  * Vy-? Samma sak som #, dvs hashtag. Övergiven teknik.
 
 
 *Det finns en anledning till att Google 1 och Google 2 inte finns*
