@@ -1,4 +1,4 @@
-### [Bildbanken 2](https://storage.googleapis.com/bildbank2/index.html)
+### [Bildbanken](https://bildbanken.schack.se)
   * Detta är den senaste versionen
   * Snabbare
   * Bättre upplösning
@@ -6,7 +6,7 @@
   * Open Source
   * Utvecklad av Christer Nilsson
 
-#### [Bildbanken 1](https://bildbanken.schack.se/)
+#### [Bildbanken förra versionen](https://bildbanken1.schack.se/)
   * Originalversionen. Closed Source. BB2 ersätter denna på alla sätt.
 * Lars OA Hedlunds systematiska översiktssidor. Varning: (80% av länkarna går till Bildbanken 1.)
   * [Stockholmsschack](https://www.stockholmsschack.se/bilder/)
