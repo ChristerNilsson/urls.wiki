@@ -8,5 +8,5 @@
   * [Bildbanken](https://bildbanken.schack.se)
   * [[Floating Berger]]
   * [SRS](https://www.seniorschackstockholm.se/)
-  * [SRS 3](https://christernilsson.github.io/HugoLabServer/)
+  * [SRS Hugo](https://christernilsson.github.io/HugoLabServer/)
   * [SSS](https://www.schacksallskapet.se/)
