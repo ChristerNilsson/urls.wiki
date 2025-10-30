@@ -5,7 +5,7 @@
 * [Kalkylator](https://christernilsson.github.io/2023-008-Kalkyl/)
 * [Google Meet](https://meet.google.com)
 * Schack
-  * [[Bildbanken]]
+  * [Bildbanken](bildbanken.schack.se)
   * [[Floating Berger]]
   * [SRS](https://www.seniorschackstockholm.se/)
   * [SRS 3](https://christernilsson.github.io/HugoLabServer/)
