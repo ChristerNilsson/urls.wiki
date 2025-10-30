@@ -10,6 +10,4 @@
   * [[Floating Berger]]
   * [SRS](https://www.seniorschackstockholm.se/)
   * [SRS 3](https://christernilsson.github.io/HugoLabServer/)
-  * [SRS wiki](https://christernilsson.github.io/SRS_wiki/)
   * [SSS](https://www.schacksallskapet.se/)
-* [SRS Wiki dev](https://github.com/ChristerNilsson/SRS_wiki/wiki/index)
