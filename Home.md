@@ -3,7 +3,6 @@
 * [Spel](https://github.com/ChristerNilsson/ubuntu/wiki/Spel)
 * [IQ](https://christernilsson.github.io/2024/036-IQ-generator/)
 * [Kalkylator](https://christernilsson.github.io/2023-008-Kalkyl/)
-* [Väder](https://wttr.in/Skarpnäck)
 * [Google Meet](https://meet.google.com)
 * Schack
   * [[Bildbanken]]
