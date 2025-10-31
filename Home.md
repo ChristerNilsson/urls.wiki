@@ -8,4 +8,4 @@
   * [Bildbanken](https://bildbanken.schack.se)
   * [[Floating Berger]]
   * [SRS](https://www.seniorschackstockholm.se/) [Hugo](https://christernilsson.github.io/HugoLabServer/)
-  * [SSS](https://www.schacksallskapet.se/)
+  * [SSS](https://resultat.schack.se/ShowTournamentServlet?id=16653)
