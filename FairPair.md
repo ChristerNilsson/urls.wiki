@@ -1,6 +1,6 @@
 ### Floating Berger a.k.a. FairPair
 
-* [Floating Berger](https://christernilsson.github.io/FloatingBerger)
+* [FairPair](https://christernilsson.github.io/FairPair)
 * [Performance Calculator](https://christernilsson.github.io/HugoLabServer/klubben/medlemmar/jan-christer-nilsson/performance_calculator/)
 
 ### Äldre länkar
