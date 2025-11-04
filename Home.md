@@ -7,7 +7,7 @@
 * [8-12 Reps](https://christernilsson.github.io/2025/031-8-12-reps/)
 * Schack
   * [Bildbanken](https://bildbanken.schack.se)
-  * [[FairPair]]
+  * [FairPair](https://fairpair.se)
   * [Performance Calculator](https://christernilsson.github.io/HugoLabServer/klubben/medlemmar/jan-christer-nilsson/performance_calculator/)
   * [SRS](https://www.seniorschackstockholm.se/) [Hugo](https://christernilsson.github.io/HugoLabServer/)
   * [SSS](https://resultat.schack.se/ShowTournamentServlet?id=16653)
