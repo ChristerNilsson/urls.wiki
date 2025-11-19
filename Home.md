@@ -5,7 +5,7 @@
 * [Kalkylator](https://christernilsson.github.io/2023-008-Kalkyl/)
 * [Google Meet](https://meet.google.com)
 * [8-12 Reps](https://christernilsson.github.io/2025/031-8-12-reps/)
-* [AsciiDoc Ref](https://docs.asciidoctor.org/asciidoc/latest/_exports/asciidoc-pre-spec.pdf#syntax-quick-reference)
+* [AsciiDoc Ref](https://docs.asciidoctor.org/asciidoc/latest/_exports/asciidoc-pre-spec.pdf#syntax-quick-reference) [Cheat Sheet](https://gist.github.com/powerman/d56b2675dfed38deb298)
 * Schack
   * [Bildbanken](https://bildbanken.schack.se)
   * [FairPair](https://fairpair.se)
