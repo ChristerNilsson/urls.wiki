@@ -8,7 +8,7 @@
 * [AsciiDoc Ref](https://docs.asciidoctor.org/asciidoc/latest/_exports/asciidoc-pre-spec.pdf#syntax-quick-reference) [Cheat Sheet](https://gist.github.com/powerman/d56b2675dfed38deb298) [Sandbox](https://asciidoc.org/)
 * Schack
   * [Bildbanken](https://bildbanken.schack.se)
-  * [FairPair](https://fairpair.se)
+  * [FairPair](https://fairpair.se) [FairPair BETA](https://christernilsson.github.io/2025/035-FairPair/)
   * [Performance Calculator](https://christernilsson.github.io/HugoLabServer/klubben/medlemmar/jan-christer-nilsson/performance_calculator/)
   * [SRS](https://www.seniorschackstockholm.se/) [Hugo](https://christernilsson.github.io/HugoLabServer/)
   * [SSS](https://resultat.schack.se/ShowTournamentServlet?id=16653)
