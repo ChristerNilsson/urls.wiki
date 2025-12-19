@@ -9,7 +9,7 @@
 * Schack
   * [Bildbanken](https://bildbanken.schack.se)
   * [FairPair](https://fairpair.se) [FairPair BETA](https://christernilsson.github.io/2025/035-FairPair/)
-  * [Performance Calculator](https://christernilsson.github.io/HugoLabServer/klubben/medlemmar/jan-christer-nilsson/performance_calculator/)[Kivij](http://www.hirmulintu.fi/juha/chess/en/performance_calculator.shtml)
+  * [Performance Calculator](https://christernilsson.github.io/HugoLabServer/klubben/medlemmar/jan-christer-nilsson/performance_calculator/) [Kivij](http://www.hirmulintu.fi/juha/chess/en/performance_calculator.shtml)
   * [SRS](https://www.seniorschackstockholm.se/) [Hugo](https://christernilsson.github.io/HugoLabServer/)
   * [SSS](https://resultat.schack.se/ShowTournamentServlet?id=16653)
   * [Kostnad](https://christernilsson.github.io/HugoLabServer/klubben/medlemmar/jan-christer-nilsson/kostnader/)
