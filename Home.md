@@ -13,4 +13,4 @@
   * [Kivij](http://www.hirmulintu.fi/juha/chess/en/performance_calculator.shtml) [Tasaselo](https://shakki.net/tasaselo/)
   * [SRS](https://www.seniorschackstockholm.se/) [Hugo](https://christernilsson.github.io/HugoLabServer/)
   * [SSS](https://resultat.schack.se/ShowTournamentServlet?id=16653)
-  * [Kostnad](https://christernilsson.github.io/HugoLabServer/klubben/medlemmar/jan-christer-nilsson/kostnader/)
+  * [Kostnad](https://christernilsson.github.io/HugoLabServer/klubben/medlemmar/christer-nilsson/kostnader/)
