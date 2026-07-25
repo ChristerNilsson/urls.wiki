@@ -5,6 +5,7 @@
 * [Kompass](https://christernilsson.github.io/2026/135-gpskarta/)
 * Schack
   * [Bildbanken](https://bildbanken.schack.se)
+  * [Bildportalen](https://christernilsson.github.io/Bildportalen/)
   * [FairPair](https://fairpair.se) [FairPair BETA](https://christernilsson.github.io/2025/035-FairPair/)
   * [Performance Calculator](https://christernilsson.github.io/HugoLabServer/klubben/medlemmar/christer-nilsson/performance_calculator/)
   * [Tasaselo](https://shakki.net/tasaselo/)
