@@ -2,6 +2,7 @@
 * [Github](https://github.com/ChristerNilsson)
 * [Kalkylator](https://christernilsson.github.io/2023-008-Kalkyl/)
 * [Kompass](https://christernilsson.github.io/2026/135-gpskarta/)
+* [[Omarchy]]
 * [Spel](https://github.com/ChristerNilsson/ubuntu/wiki/Spel)
 * Schack
   * [Bildbanken](https://bildbanken.schack.se)
