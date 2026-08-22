@@ -2,13 +2,13 @@ Detta gäller member.chess.se
 
 ### To Do
 
-* Är lokalen bokad?
-* Finns bemanning till kafeet?
-* Aug 24 - Massmail till Distriktet (Sandbom)
-* Aug 27 - Massmail till Klubben
-* Aug 27 - Kolla att FIDE reggat turneringen
-* Sep 02 - Nycklar från Dan Israel
-* Sep 02 - Skriv ut namnskyltar
+* [ ] Är lokalen bokad?
+* [ ] Finns bemanning till kafeet?
+* [ ] Aug 24 - Massmail till Distriktet (Sandbom)
+* [ ] Aug 27 - Massmail till Klubben
+* [x] Aug 27 - Kolla att FIDE reggat turneringen
+* [ ] Sep 02 - Nycklar från Dan Israel
+* [ ] Sep 02 - Skriv ut namnskyltar
 
 ### Länkar
 
