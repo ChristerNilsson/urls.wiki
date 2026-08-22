@@ -10,5 +10,5 @@
   * [Hugo](https://christernilsson.github.io/HugoLabServer/)
   * [Performance Calculator](https://christernilsson.github.io/HugoLabServer/klubben/medlemmar/christer-nilsson/performance_calculator/)
   * [SRS](https://www.seniorschackstockholm.se/)
-  * [SrS-Schweizer]
+  * [[SrS-Schweizer]]
   * [Tasaselo](https://shakki.net/tasaselo/)
