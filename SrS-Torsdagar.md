@@ -119,3 +119,6 @@ Skriv ut Ställning och Bordslista
 
 [Deltagarlista (för ledarna)](https://docs.google.com/spreadsheets/d/1Sl9-PBjsJ-vhOB6BLbXhPSB_GdNzLPDzUgQySkccxi4/edit?gid=1744888930#gid=1744888930)
 
+### Historik
+
+[VT 2025](https://s2.chess-results.com/tnr1316880.aspx?lan=6&art=1&rd=11&SNode=S0)
