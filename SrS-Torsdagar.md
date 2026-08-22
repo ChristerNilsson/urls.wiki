@@ -122,5 +122,5 @@ Skriv ut Ställning och Bordslista
 ### Historik
 
 * [VT 2026](https://s2.chess-results.com/tnr1316880.aspx?lan=6&art=1&rd=11&SNode=S0)
-* [HT 2025]()
+* [HT 2025](https://s1.chess-results.com/tnr1247798.aspx?lan=6)
 * [VT 2025](https://s1.chess-results.com/tnr1091485.aspx?lan=6)
