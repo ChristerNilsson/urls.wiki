@@ -4,6 +4,7 @@ Detta gäller member.chess.se
 
 * [ ] Är lokalen bokad?
 * [ ] Finns bemanning till kafeet?
+* [x] [ELO-anmälan](https://schack.se/anmalan-och-arrangorens-ansvar/)
 * [ ] Aug 24 - Massmail till Distriktet (Sandbom)
 * [ ] Aug 27 - Massmail till Klubben
 * [x] Aug 27 - Kolla att FIDE reggat turneringen
