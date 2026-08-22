@@ -10,6 +10,7 @@ Detta gäller member.chess.se
 * [x] Aug 27 - Kolla att FIDE reggat turneringen
 * [ ] Sep 02 - Nycklar från Dan Israel
 * [ ] Sep 02 - Skriv ut namnskyltar
+* [ ] Sep 02 - Lotta och skriv ut Bordslista
 
 ### Länkar
 
