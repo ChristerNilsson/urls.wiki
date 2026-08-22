@@ -21,7 +21,8 @@ Detta gäller member.chess.se
 
 * Mini-PC + Kragg
 * Kbd + Mus
-* Kabel ?
+* HDMI-kabel ?
+* Skärm ?
 * Gröna ark till skrivaren
 * Schackprotokoll
 
