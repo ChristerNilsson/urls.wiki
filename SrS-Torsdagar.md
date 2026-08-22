@@ -99,10 +99,6 @@ OK
 * [Lathund](lathund)
 * [Erfarenheter](erfarenheter)
 * [Intro](intro)
-
-### member.schack.se
-
-[Länk]()
  
 ### Spara och skriv ut.
 
