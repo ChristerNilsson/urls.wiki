@@ -117,7 +117,7 @@ Skriv ut Ställning och Bordslista
 
 ### Google Sheets
 
-[Ordna KM](https://docs.google.com/spreadsheets/d/1nN1lvE0DtTPAjAJgLc3COxFrvk2XUoPD/edit?gid=1119122091#gid=1119122091)
+[Excel: Ordna turnering](https://docs.google.com/spreadsheets/d/1nN1lvE0DtTPAjAJgLc3COxFrvk2XUoPD/edit?gid=1119122091#gid=1119122091)
 
 [Deltagarlista (för deltagarna)](https://docs.google.com/spreadsheets/d/1a0WsZ3VMIfdtGnJ8je8hE8GKW1EL8oZxtDBgjDTUghI/edit?gid=1744888930#gid=1744888930)
 
