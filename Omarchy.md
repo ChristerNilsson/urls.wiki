@@ -4,6 +4,6 @@ Här står allt jag behöver veta om min installation av Omarchy Quattro
 * [x] Codex
 * [x] gmail
 
-* [Hotkeys](https://github.com/basecamp/omarchy/blob/quattro/manual/07-hotkeys.md
+* [Hotkeys](https://github.com/basecamp/omarchy/blob/quattro/manual/07-hotkeys.md)
 * [[Micro]]
 
