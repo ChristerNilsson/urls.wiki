@@ -26,6 +26,9 @@ Redaktören ska arbeta med klartextnamnen. Dessa översätts mha json till Googl
 
 ### Ett Enklare alternativ
 
-Man skulle kunna tänka sig att lagra allt på servern, i en normal struktur, men då tappar man notifieringen och möjligheten att hämta filerna på redaktörernas servrar. Det är svårt att ersätta de saker som Google Drive erbjuder. Redaktörerna måste kunna stänga av sina datorer. Det innebär att filerna måste upp i molnet. Notifieringen är viktig för att få snabb uppdatering.
-
-
+Man skulle kunna tänka sig att lagra allt på servern, i en normal struktur,  
+men då tappar man notifieringen och möjligheten att hämta filerna på redaktörernas servrar.  
+Det är svårt att ersätta de saker som Google Drive erbjuder.  
+Redaktörerna måste kunna stänga av sina datorer.  
+Det innebär att filerna måste upp i molnet.  
+Notifieringen är viktig för att få snabb uppdatering.  
