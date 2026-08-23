@@ -1,7 +1,14 @@
 Syftet med denna är att minimera kraven på redaktörerna.  
 Den utgår från tekniken som används av BildPortalen.  
 
-### Redaktörsperspektivet.
+### Användarperspektivet
+
+Användarna läser in json-filen.  
+Därefter kan de klicka sig fram i trädet.  
+Då de kommer till ett löv, hämtas filen (t ex bilden, pdfen) från Google Drive.  
+Detta måste även fungera när Redaktören provkör md-filen.  
+
+### Redaktörsperspektivet
 
 Varje Redaktör arbetar med sin del mha sin Utforskare.  
 Denna katalog registreras av Christer Nilsson.  
