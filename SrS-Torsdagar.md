@@ -22,10 +22,9 @@ Detta gäller member.chess.se
 
 ### Tag med till Salongerna
 
-* Mini-PC + Kragg
+* Mini-PC + nätadapter
+* ASUS-skärm + hållare + USB-C kabel
 * Kbd + Mus
-* HDMI-kabel ?
-* Skärm ?
 * Gröna ark till skrivaren
 * Schackprotokoll
 
