@@ -24,7 +24,7 @@ Texten visas för användaren och abc123 är rappakaljan som identifierar en fil
 Denna hanteras lite olika beroende på innehåll.  
 Redaktören ska arbeta med klartextnamnen. Dessa översätts mha json till Google Drives rappakalja.  
 
-### Ett Enklare alternativ
+### Ett enklare alternativ
 
 Man skulle kunna tänka sig att lagra allt på servern, i en normal struktur,  
 men då tappar man notifieringen och möjligheten att hämta filerna på redaktörernas servrar.  
