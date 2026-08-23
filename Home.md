@@ -10,7 +10,6 @@
   * [FairPair](https://fairpair.se) [FairPair BETA](https://christernilsson.github.io/2025/035-FairPair/)
   * [Hugo](https://christernilsson.github.io/HugoLabServer/)
   * [Performance Calculator](https://christernilsson.github.io/HugoLabServer/klubben/medlemmar/christer-nilsson/performance_calculator/)
-  * [SRS](https://www.seniorschackstockholm.se/)
-  * [[SrS-Torsdagar]]
+  * [SRS](https://www.seniorschackstockholm.se/) [Torsdagar](SrS-Torsdagar)
   * [Tasaselo](https://shakki.net/tasaselo/)
   * [[WebPortalen-ToDo]]
