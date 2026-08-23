@@ -13,3 +13,4 @@
   * [SRS](https://www.seniorschackstockholm.se/)
   * [[SrS-Torsdagar]]
   * [Tasaselo](https://shakki.net/tasaselo/)
+  * [[WebPortalen-ToDo]]
