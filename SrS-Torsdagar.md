@@ -48,6 +48,23 @@ Detta gäller member.chess.se
 7. Efter lottning: sätt resultat = Empty
 8. Utskrift av Bordslista
 
+### Personlig frirond 
+
+|Rond|Spelare      |Bonus|
+|:-: |-            |:-:|
+|   1|Berg Susanna|½|
+|   1|Viklund Dick|½|
+
+½ poäng delas ut efter att ronden spelats.  
+Max två frironder per spelare.  
+Orsak behöver ej anges.  
+Sista två ronderna accepteras Personlig frirond ej.  
+
+Pairings | Exclude Player...  
+Klicka på spelaren  
+Klicka på ronden som ska avmarkeras  
+OK  
+
 ### Uppskjutna partier
 
 R = Rond  
@@ -78,22 +95,6 @@ Efter verkligt parti: Stryk Tendens och ange Resultat
 Acceptabel orsak: Huvudsakligen sjukdom  
 
 Printa Bordlista och Ställning **efter att** tendensen nollställts.  
-
-### Personlig frirond 
-
-|Rond|Spelare      |Bonus|
-|:-: |-            |:-:|
-|   1|Berg Susanna |½|
-
-½ poäng delas ut efter att ronden spelats.  
-Max två frironder per spelare.  
-Orsak behöver ej anges.  
-Sista två ronderna accepteras Personlig frirond ej.  
-
-Pairings | Exclude Player...  
-Klicka på spelaren  
-Klicka på ronden som ska avmarkeras  
-OK  
 
 ## Inledning
 
