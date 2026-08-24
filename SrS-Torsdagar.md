@@ -5,11 +5,11 @@ Detta gäller member.chess.se
 * [ ] Är lokalen bokad?
 * [ ] Finns bemanning till kafeet?
 * [x] [ELO-anmälan](https://schack.se/anmalan-och-arrangorens-ansvar/)
-* [ ] Ring Dan Israel om nycklar
+* [x] Ring Dan Israel om nycklar
 * [ ] Aug 24 - Massmail till Distriktet (Sandbom)
 * [ ] Aug 27 - Massmail till Klubben
 * [x] Aug 27 - Kolla att FIDE reggat turneringen
-* [ ] Sep 02 - Nycklar från Dan Israel
+* [x] Sep 02 - Nycklar från Dan Israel
 * [ ] Sep 02 - Skriv ut namnskyltar
 * [ ] Sep 02 - Lotta och skriv ut Bordslista
 
