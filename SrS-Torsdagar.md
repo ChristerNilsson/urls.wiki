@@ -52,8 +52,8 @@ Detta gäller member.chess.se
 
 |Rond|Spelare      |Bonus|
 |:-: |-             |:-:|
-|   1|Berg Susanna  |½|
-|   1|Viklund Dick  |½|
+|   1|Susanna Berg  |½|
+|   1|Dick Viklund  |½|
 |   1|Göran Adamsson|½|
 |   1|Jovan Nikander|½|
 
