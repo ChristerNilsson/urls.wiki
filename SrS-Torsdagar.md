@@ -6,7 +6,7 @@ Detta gäller member.chess.se
 * [ ] Finns bemanning till kafeet?
 * [x] [ELO-anmälan](https://schack.se/anmalan-och-arrangorens-ansvar/)
 * [x] Ring Dan Israel om nycklar
-* [ ] Aug 24 - Massmail till Distriktet (Sandbom)
+* [x] Aug 24 - Massmail till Distriktet (Sandbom)
 * [ ] Aug 27 - Massmail till Klubben
 * [x] Aug 27 - Kolla att FIDE reggat turneringen
 * [x] Sep 02 - Nycklar från Dan Israel
@@ -51,9 +51,12 @@ Detta gäller member.chess.se
 ### Personlig frirond 
 
 |Rond|Spelare      |Bonus|
-|:-: |-            |:-:|
-|   1|Berg Susanna|½|
-|   1|Viklund Dick|½|
+|:-: |-             |:-:|
+|   1|Berg Susanna  |½|
+|   1|Viklund Dick  |½|
+|   1|Göran Adamsson|½|
+|   1|Jovan Nikander|½|
+
 
 ½ poäng delas ut efter att ronden spelats.  
 Max två frironder per spelare.  
