@@ -48,7 +48,6 @@ Detta gäller member.chess.se
 7. Efter lottning: sätt resultat = Empty
 8. Utskrift av Bordslista
 
-[uppskjutna-partier-och-foranmald-frirond](https://schack.se/uppskjutna-partier-och-foranmald-frirond/)
 
 * **Lottning** 
   * **Registrera ½ poäng w.o.** (fungerar bara med FIDE-schweizer)
@@ -75,17 +74,17 @@ Sista två ronderna accepteras Personlig frirond ej.
 
 R = Rond  
 B = Bord  
-T = Tendens  
  
-|R|B |Vit        |Svart      |T|Res|
-|-|-:|-          |-          |-|:-:|
+|R|B |Vit        |Svart      |Res|
+|-|-:|-          |-          |:-:|
 
-Tendens: eloskillnad <= 200 ger remi  
+Resultat: Uppskjutet
+Tendens: alltid remi för båda 
 Versaler: Spelaren som initierade uppskjutandet  
-Efter verkligt parti: Stryk Tendens och ange Resultat  
-Acceptabel orsak: Huvudsakligen sjukdom  
+Efter verkligt parti: Byt Uppskjutet mot det verkliga resultatet.  
+Acceptabel orsak: Huvudsakligen sjukdom. Domaren avgör.
 
-Printa Bordlista och Ställning **efter att** tendensen nollställts.  
+(Printa Bordlista och Ställning **efter att** tendensen nollställts)
 
 ## Inledning
 
