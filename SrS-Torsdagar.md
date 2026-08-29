@@ -50,11 +50,11 @@ Detta gäller member.chess.se
 
 [uppskjutna-partier-och-foranmald-frirond](https://schack.se/uppskjutna-partier-och-foranmald-frirond/)
 
-* Lottning 
-  * Registrera 1/2 poäng w.o. (fungerar bara med FIDE-schweizer)
+* *Lottning* 
+  * *Registrera 1/2 poäng w.o.* (fungerar bara med FIDE-schweizer)
   * Välj spelare och rondnummer
-* Lottning
-  * Lotta nästa rond
+* *Lottning*
+  * *Lotta nästa rond*
 
 ### Personlig frirond 
 
