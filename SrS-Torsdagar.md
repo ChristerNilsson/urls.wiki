@@ -71,11 +71,6 @@ Max två frironder per spelare.
 Orsak behöver ej anges.  
 Sista två ronderna accepteras Personlig frirond ej.  
 
-Pairings | Exclude Player...  
-Klicka på spelaren  
-Klicka på ronden som ska avmarkeras  
-OK  
-
 ### Uppskjutna partier
 
 R = Rond  
