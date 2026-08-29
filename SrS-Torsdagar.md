@@ -78,8 +78,8 @@ B = Bord
 |R|B |Vit        |Svart      |Res|
 |-|-:|-          |-          |:-:|
 
-Resultat: Uppskjutet
-Tendens: alltid remi för båda 
+Resultat: Uppskjutet. 
+Tendens: alltid remi för båda  
 Versaler: Spelaren som initierade uppskjutandet  
 Efter verkligt parti: Byt Uppskjutet mot det verkliga resultatet.  
 Acceptabel orsak: Huvudsakligen sjukdom. Domaren avgör.
