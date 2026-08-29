@@ -48,6 +48,8 @@ Detta gäller member.chess.se
 7. Efter lottning: sätt resultat = Empty
 8. Utskrift av Bordslista
 
+[uppskjutna-partier-och-foranmald-frirond](https://schack.se/uppskjutna-partier-och-foranmald-frirond/)
+
 ### Personlig frirond 
 
 |Rond|Spelare      |Bonus|
