@@ -57,12 +57,16 @@ Detta gäller member.chess.se
 
 ### Personlig frirond 
 
-|Rond|Spelare      |Bonus|
-|:-: |-             |:-:|
-|   1|Susanna Berg  |½|
-|   1|Dick Viklund  |½|
-|   1|Göran Adamsson|½|
-|   1|Jovan Nikander|½|
+|Rond|Spelare      
+|:-: |-             |
+|   1|Susanna Berg  |
+|   1|Dick Viklund  |
+|   1|Göran Adamsson|
+|   1|Jovan Nikander|
+|   1|Valeri Ivanyuhin|
+|   1|Jockum Wahlberg|
+|   2|Ove Hartzell|
+|   2|Hans Weström|
 
 
 ½ poäng delas ut efter att ronden spelats.  
