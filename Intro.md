@@ -24,5 +24,5 @@ T ex första schackklubb och årtal. (Klippan 1967)
 * Jan Karlsson
 
 ### Fotografering
-Som ni ser har jag skapat namnskyltar.  
-Jag kommer att fotografera er idag för att bekämpa min, och andras, ansiktsblindhet.
+Som ni ser har jag skapat nya namnskyltar.  
+Jag kommer att fotografera er för att förbättra min förmåga att koppla ansikte till namn.
