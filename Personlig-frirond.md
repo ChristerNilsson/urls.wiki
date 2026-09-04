@@ -1,6 +1,6 @@
 Personlig frirond meddelas via SMS eller mail till Christer Nilsson.  
 Muntligt meddelande är inte tillräckligt pålitligt.  
-Detta pga att medlemssystemet inte visar vilka personliga frironder som registrerats.  
+Detta pga att medlemssystemet inte visar vilka personliga frironder som registrerats, förrän efter lottningen.   
 
 |Spelare          |1|2|3|4|5|6|7|8|9|
 |:-               |-|-|-|-|-|-|-|-|-|       
