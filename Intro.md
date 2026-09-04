@@ -1,8 +1,12 @@
-### Personlig frirond
+### Personlig Frirond (PF)
 
-Dessa meddelas via SMS eller mail till Christer Nilsson. T ex "Personlig frirond rond 2"   
+Alla deltagare kan ta ut två stycken PF.  
+En PF måste tas ut före lottning.  
+Sista två ronderna kan man inte ta ut PF.  
+
+Dessa meddelas via SMS eller mail till Christer Nilsson. T ex "PF 2"   
 Medlemssystemet visar inte vilka frironder som registrerats förrän efter lottning.  
-Därför finns det en [lista med frironder](https://docs.google.com/spreadsheets/d/1evcU0Gjg3z0RSEq91L2DClSDxlj3jUqN2DexjxHdtXY/edit?usp=sharing) som har mailats till er.  
+Därför finns det en [lista med frironder](https://docs.google.com/spreadsheets/d/1evcU0Gjg3z0RSEq91L2DClSDxlj3jUqN2DexjxHdtXY/edit?usp=sharing) som har mailats till er. Kontrollera denna om ni vill försäkra er om att ni får en PF.
 
 ### Skrällar
 
