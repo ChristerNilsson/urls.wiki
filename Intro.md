@@ -1,3 +1,7 @@
+### Personliga frirond
+
+Dessa medde
+
 ### Skrällar
 
 |Rond|Deltagare|Elogap|ratingdiff|
