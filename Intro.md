@@ -1,6 +1,8 @@
-### Personliga frirond
+### Personlig frirond
 
-Dessa medde
+Dessa meddelas via SMS eller mail till Christer Nilsson. T ex "Personlig frirond rond 2"   
+Medlemssystemet visar inte vilka frironder som registrerats förrän efter lottning.  
+Därför finns det en [lista med frironder](https://docs.google.com/spreadsheets/d/1evcU0Gjg3z0RSEq91L2DClSDxlj3jUqN2DexjxHdtXY/edit?usp=sharing) som har mailats till er.  
 
 ### Skrällar
 
