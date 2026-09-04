@@ -1,6 +1,6 @@
 ### Skrällar
 
-|Rond}Deltagare|Elogap|ratingdiff|
+|Rond|Deltagare|Elogap|ratingdiff|
 |-|-|-:|-:|
 |1|Johan Sterner|353|17.8|
 |1|Stefan Lindh|272|16.6|
