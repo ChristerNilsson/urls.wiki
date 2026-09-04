@@ -1,3 +1,6 @@
+Personlig frirond kan endast meddelas via SMS eller mail till Christer Nilsson.
+Detta pga att medlemssystemet inte visar vilka personliga frironder som registrerats.
+
 |Spelare          |1|2|3|4|5|6|7|8|9|
 |:-               |-|-|-|-|-|-|-|-|-|       
 |Susanna Berg     |1|
