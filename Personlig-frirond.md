@@ -8,3 +8,4 @@
 |Jockum Wahlberg  |1|
 |Ove Hartzell     | |2|
 |Hans Weström     | |2|
+|Lennart Johansson| |2|
