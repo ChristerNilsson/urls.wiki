@@ -1,7 +1,7 @@
 ### Personlig Frirond (PF)
 
 Alla deltagare kan ta ut två stycken PF.  
-En PF måste tas ut före lottning.  
+En PF för en viss rond måste begäras innan ronden lottats.  
 Sista två ronderna kan man inte ta ut PF.  
 
 Dessa meddelas via SMS eller mail till Christer Nilsson. T ex "PF 2"   
