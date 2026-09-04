@@ -7,16 +7,22 @@
 |1|Magnus Karlsson|141|6.8|
 
 ### Presentation av nya deltagare
+T ex första schackklubb och årtal. (Klippan 1967)  
+
 * Mikael Näslund
 * Camilo Garcia Giraldo
 * Ivan Franchuk
 * Stefan Lindh
 * Jovan Nikander
 * Göran Adamsson
-* Valeri Ivayuhin
+* Valeri Ivanyuhin
 * Jockum Wahlberg
 * Andreas Segeljakt
 * Bo E Eriksson
 * Stefan Bäcklin
 * Anders Hillbur
 * Jan Karlsson
+
+### Fotografering
+Som ni ser har jag skapat namnskyltar.  
+Jag kommer att fotografera er idag för att bekämpa min, och andras, ansiktsblindhet.
