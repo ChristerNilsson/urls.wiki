@@ -1,7 +1,6 @@
 Detta gäller member.chess.se
 
-### Personlig frirond
-[[Personlig frirond]]
+[Personlig frirond](https://docs.google.com/spreadsheets/d/1evcU0Gjg3z0RSEq91L2DClSDxlj3jUqN2DexjxHdtXY/edit?usp=sharing)
 
 ### To Do
 
