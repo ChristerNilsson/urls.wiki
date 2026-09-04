@@ -1,5 +1,5 @@
 |Spelare          |1|2|3|4|5|6|7|8|9|
-|:-:              |-|-|-|-|-|-|-|-|-|       
+|:-               |-|-|-|-|-|-|-|-|-|       
 |Susanna Berg     |1|
 |Dick Viklund     |1|
 |Göran Adamsson   |1|
