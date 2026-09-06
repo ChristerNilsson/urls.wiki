@@ -4,6 +4,8 @@ Detta gäller member.chess.se
 
 [[Intro]]
 
+[Face Recognition](https://christernilsson.github.io/138-FaceRecognition)
+
 ### To Do
 
 * [ ] Är lokalen bokad?
