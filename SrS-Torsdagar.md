@@ -4,7 +4,7 @@ Detta gäller member.chess.se
 
 [[Intro]]
 
-[Face Recognition](https://christernilsson.github.io/138-FaceRecognition)
+[Face Recognition](https://christernilsson.github.io/2026/138-FaceRecognition)
 
 ### To Do
 
