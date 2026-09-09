@@ -1,3 +1,9 @@
+### Hur många preppar sitt parti mot motståndaren?
+
+Jag funderar på att flytta lottningstidpunkten till söndag kväll.
+Det beror huvudsakligen på att Ställningen som visas efter lottning är något obskyr, som ni kanske märkt.
+Programmeraren tycker detta är oviktigt och jag tvingades därför ta fram en work around.
+
 ### Personlig Frirond (PF)
 
 Alla deltagare kan ta ut två stycken PF.  
@@ -7,12 +13,6 @@ Sista två ronderna kan man inte ta ut PF.
 Dessa meddelas via SMS eller mail till Christer Nilsson. T ex "PF 2"   
 Medlemssystemet visar inte vilka frironder som registrerats förrän efter lottning.  
 Därför finns det en [lista med frironder](https://docs.google.com/spreadsheets/d/1evcU0Gjg3z0RSEq91L2DClSDxlj3jUqN2DexjxHdtXY/edit?usp=sharing) som har mailats till er. Kontrollera denna om ni vill försäkra er om att ni får en PF.
-
-### Bug i Medlemssystemet?
-
-Den halvpoäng man får när man tar en personlig frirond, redovisas tyvärr en rond för tidigt.
-Visa detta på skärmen.
-Vill ni få detta åtgärdat, ring eller maila kansliet och påpeka detta!
 
 ### Skrällar
 
