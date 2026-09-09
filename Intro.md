@@ -26,12 +26,12 @@ Vill ni få detta åtgärdat, ring eller maila kansliet och påpeka detta!
 T ex första schackklubb och årtal. (Klippan 1967)  
 
 * *Mikael Näslund*
-* Camilo Garcia Giraldo
 * *Ivan Franchuk*
+* *Valeri Ivanyuhin*
+* Camilo Garcia Giraldo
 * Stefan Lindh
 * Jovan Nikander
 * Göran Adamsson
-* *Valeri Ivanyuhin*
 * Jockum Wahlberg
 * Andreas Segeljakt
 * Bo E Eriksson
