@@ -39,7 +39,7 @@ T ex första schackklubb och årtal. (Klippan 1967)
 * Anders Hillbur
 * Jan Karlsson
 
-De med kursiva namn ombedes maila sin telefonnummer till Christer
+De med kursiva namn ombedes maila sina telefonnummer till Christer
 
 ### Fotografering
 Som ni ser har jag skapat nya namnskyltar.  
