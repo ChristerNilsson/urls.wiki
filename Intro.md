@@ -1,8 +1,8 @@
-### Hur många preppar sitt parti mot motståndaren?
+### Flytt av lottningstidpunkt
 
-Jag funderar på att flytta lottningstidpunkten till söndag kväll.
-Det beror huvudsakligen på att Ställningen som visas efter lottning är något obskyr, som ni kanske märkt.
-Programmeraren tycker detta är oviktigt och jag tvingades därför ta fram en work around.
+Jag funderar på att flytta lottningstidpunkten från torsdag kväll till söndag kväll.  
+Det beror huvudsakligen på att Ställningen som visas efter lottning är något obskyr, som ni kanske märkt.  
+Programmeraren tycker detta är oviktigt och jag tvingades därför ta fram denna work around.  
 
 ### Personlig Frirond (PF)
 
