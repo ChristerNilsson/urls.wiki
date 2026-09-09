@@ -25,13 +25,13 @@ Vill ni få detta åtgärdat, ring eller maila kansliet och påpeka detta!
 ### Presentation av nya deltagare
 T ex första schackklubb och årtal. (Klippan 1967)  
 
-* Mikael Näslund
+* *Mikael Näslund
 * Camilo Garcia Giraldo
-* Ivan Franchuk
+* *Ivan Franchuk
 * Stefan Lindh
 * Jovan Nikander
 * Göran Adamsson
-* Valeri Ivanyuhin
+* *Valeri Ivanyuhin
 * Jockum Wahlberg
 * Andreas Segeljakt
 * Bo E Eriksson
