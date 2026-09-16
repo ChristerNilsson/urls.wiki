@@ -40,7 +40,7 @@ T ex första schackklubb och årtal. (Klippan 1967)
 
 Dick Viklund upptäckte problemen först och larmade mig 10 sep 17:36.  
 Han skulle möta en person med en poängs skillnad, istället för det normala noll eller möjligen en halv.  
-När jag kontrollerade detta upptäckte jag att Bele Ullmark skulle få den otrevliga frironden, trots att han hade vunnit ett parti.  
+När jag kontrollerade detta upptäckte jag dessutom att Bele Ullmark skulle få den otrevliga frironden, trots att han hade vunnit ett parti.  
 
 Peter Halvarsson var programmeraren som konstaterade att min felrapport var korrekt.  
 Han letade upp felet genom att se vad lottningsmotorn spottade ur sig.  
