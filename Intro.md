@@ -11,8 +11,8 @@ Skrällarna blir mindre och mindre, rond för rond
 
 Här kan man klicka på ett namn och se hur den personen ser ut i två dimensioner.  
 Man kan dessutom träna upp sin förmåga att känna igen dessa spelare.  
-I båda riktningarna, dvs namn till bild och bild till namn. 
-Länken finns i ett av mina mail till er. 
+I båda riktningarna, dvs namn till bild och bild till namn.  
+Länken finns i ett av mina mail till er.   
 
 ### Presentation av nya deltagare
 
