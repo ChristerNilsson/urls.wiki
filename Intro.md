@@ -1,3 +1,40 @@
+### Lottningstidpunkt
+
+Vi går tillbaks till torsdag kvällar 23.59
+
+### Förra rondens skräll
+
+Stefan Lind 159 elos.  
+Skrällarna blir mindre och mindre, rond för rond  
+
+### Ansikten
+
+Här kan man klicka på ett namn och se hur den personen ser ut i två dimensioner.  
+Man kan dessutom träna upp sin förmåga att känna igen dessa spelare.  
+I båda riktningarna, dvs namn till bild och bild till namn.  
+
+### Presentation av nya deltagare
+
+T ex första schackklubb och årtal. (Klippan 1967)  
+```
+* Mikael Näslund
+* Ivan Franchuk
+* Valeri Ivanyuhin
+
+* Camilo Garcia Giraldo
+* Stefan Lindh
+* Jovan Nikander
+
+* Göran Adamsson
+* Jockum Wahlberg
+* Andreas Segeljakt
+
+* Bo E Eriksson
+* Stefan Bäcklin
+* Anders Hillbur
+* Jan Karlsson
+```
+
 ### Buggen
 
 Dick Viklund upptäckte problemen först och larmade mig 10 sep 17:36.  
@@ -36,40 +73,4 @@ Det finns fler motorer, t ex Bierema Boyz Programming, bbp (C++) och det är den
 Jag anser att all kod i samband med turneringar och motorer bör vara öppen.  
 Nu är den slutna JaVaFo utbytt mot den öppna bbp, vilket är alldeles utmärkt.  
 
-### Lottningstidpunkt
-
-Vi går tillbaks till torsdag kvällar 23.59
-
-### Förra rondens skräll
-
-Stefan Lind 159 elos.  
-Skrällarna blir mindre och mindre, rond för rond  
-
-### Ansikten
-
-Här kan man klicka på ett namn och se hur den personen ser ut i två dimensioner.  
-Man kan dessutom träna upp sin förmåga att känna igen dessa spelare.  
-I båda riktningarna, dvs namn till bild och bild till namn.  
-
-### Presentation av nya deltagare
-
-T ex första schackklubb och årtal. (Klippan 1967)  
-```
-* Mikael Näslund
-* Ivan Franchuk
-* Valeri Ivanyuhin
-
-* Camilo Garcia Giraldo
-* Stefan Lindh
-* Jovan Nikander
-
-* Göran Adamsson
-* Jockum Wahlberg
-* Andreas Segeljakt
-
-* Bo E Eriksson
-* Stefan Bäcklin
-* Anders Hillbur
-* Jan Karlsson
-```
 ### Mobiltelefonerna!
