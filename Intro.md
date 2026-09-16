@@ -1,46 +1,61 @@
-### Flytt av lottningstidpunkt
+### Buggen
 
-Jag funderar på att flytta lottningstidpunkten från torsdag kväll till söndag kväll.  
-Det beror huvudsakligen på att Ställningen som visas efter lottning är något obskyr, som ni kanske märkt.  
-Programmeraren tycker detta är oviktigt och jag tvingades därför ta fram denna work around.  
+Dick Viklund och Bele Ullmark upptäckte problemen först och larmade mig.
 
-### Personlig Frirond (PF)
+* Lottningsprogrammet består av två delar
+   * det man ser (skärmen) 
+   * det man inte ser 
 
-Alla deltagare kan ta ut två stycken PF.  
-En PF för en viss rond måste begäras innan ronden lottats.  
-Sista två ronderna kan man inte ta ut PF.  
+* Det man inte ser består av två delar
+   * databasen
+   * algoritmen
 
-Dessa meddelas via SMS eller mail till Christer Nilsson. T ex "PF 2"   
-Medlemssystemet visar inte vilka frironder som registrerats förrän efter lottning.  
-Därför finns det en [lista med frironder](https://docs.google.com/spreadsheets/d/1evcU0Gjg3z0RSEq91L2DClSDxlj3jUqN2DexjxHdtXY/edit?usp=sharing) som har mailats till er. Kontrollera denna om ni vill försäkra er om att ni får en PF.
+* Alla tre delarna var felfria
+* Problemet var att deras versionsnummer inte stämde överens.
+* När man gör större förändringar testar man normalt på tusentals turneringar. 
+* Man kör den äldre och den nya versionen och kontrollerar att de lottar exakt lika.
 
-### Skrällar
+Algoritmen (dvs Schweizer) kommer i nya versioner då och då.
+Det beror på beslut fattade av FIDE:s Tekniska Kommission (visa)
+Ett beslut som är aktuellt är att ändra frirondens värde från ett till en halv.
+Det var en sådan mismatch som orsakade den felaktiga lottningen.
 
-|Rond|Deltagare|Elogap|ratingdiff|
-|:-:|-|-:|-:|
-|1|Johan Sterner|353|17.8|
-|1|Stefan Lindh|272|16.6|
-|1|Magnus Karlsson|141|6.8|
+I den tekniska Kommissionen ingår bl a Roberto Ricca (JaVaFo closed Java) och Otto Milvang (Gacruz open, python)
+Det finns fler motorer, t ex Bierema Boyz Programming, bbp (C++) och det är denna som nu används
+
+Jag anser att all kod i samband med turneringar och motorer bör vara öppen.
+Nu är den slutna JaVaFo utbytt mot den öppna bbp, vilket är utmärkt.
+
+### Lottningstidpunkt
+
+Vi går tillbaks till torsdag kvällar 23.59
+
+### Förra rondens skräll
+
+Stefan Lind 159 elos.
+Skrällarna blir mindre och mindre, rond för rond
+
+### Ansikten
+
+Visa hur det fungerar.
 
 ### Presentation av nya deltagare
 T ex första schackklubb och årtal. (Klippan 1967)  
 
-* *Mikael Näslund*
-* *Ivan Franchuk*
-* *Valeri Ivanyuhin*
+* Mikael Näslund
+* Ivan Franchuk
+* Valeri Ivanyuhin
+
 * Camilo Garcia Giraldo
 * Stefan Lindh
 * Jovan Nikander
+
 * Göran Adamsson
 * Jockum Wahlberg
 * Andreas Segeljakt
+
 * Bo E Eriksson
 * Stefan Bäcklin
 * Anders Hillbur
 * Jan Karlsson
 
-De med kursiva namn ombedes maila sina telefonnummer till Christer
-
-### Fotografering
-Som ni ser har jag skapat nya namnskyltar.  
-Jag kommer att fotografera er för att förbättra min förmåga att koppla ansikte till namn.
