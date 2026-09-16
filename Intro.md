@@ -1,6 +1,16 @@
 ### Buggen
 
-Dick Viklund och Bele Ullmark upptäckte problemen först och larmade mig.
+Dick Viklund upptäckte problemen först och larmade mig 10 sep 17:36.  
+Han skulle möta en person med en poängs skillnad, istället för det normala noll eller möjligen en halv.  
+När jag kontrollerade detta upptäckte jag att Bele Ullmark skulle få den otrevliga frironden, trots att han hade vunnit ett parti.  
+
+Peter Halvarsson var programmeraren som konstaterade att min felrapport var korrekt.  
+Han letade upp felet genom att se vad lottningsmotorn spottade ur sig.  
+Han visste inte exakt vad som orsakade den felaktiga lottningen utan bytte ut hela motorn för att spara tid.  
+(Det visade sig senare att det bara vara lite skit i förgasaren)  
+På fredagen stod det klart att man kunde slippa problemet genom att byta ut hela schweizermotorn.  
+Under lördagen och söndagen testades detta på tusentals turneringar.  
+Och på söndagkvällen genomfördes bytet och ni fick mitt mail 23:59.  
 
 * Lottningsprogrammet består av två delar
    * det man ser (skärmen) 
@@ -13,7 +23,7 @@ Dick Viklund och Bele Ullmark upptäckte problemen först och larmade mig.
 * Alla tre delarna var felfria
 * Problemet var att deras versionsnummer inte stämde överens.
 * När man gör större förändringar testar man normalt på tusentals turneringar. 
-* Man kör den äldre och den nya versionen och kontrollerar att de lottar exakt lika.
+* Man kör den äldre och den nya versionen parallellt och kontrollerar att de lottar exakt lika.
 
 Algoritmen (dvs Schweizer) kommer i nya versioner då och då.
 Det beror på beslut fattade av FIDE:s Tekniska Kommission (visa)
@@ -24,7 +34,7 @@ I den tekniska Kommissionen ingår bl a Roberto Ricca (JaVaFo closed Java) och O
 Det finns fler motorer, t ex Bierema Boyz Programming, bbp (C++) och det är denna som nu används
 
 Jag anser att all kod i samband med turneringar och motorer bör vara öppen.
-Nu är den slutna JaVaFo utbytt mot den öppna bbp, vilket är utmärkt.
+Nu är den slutna JaVaFo utbytt mot den öppna bbp, vilket är alldeles utmärkt.
 
 ### Lottningstidpunkt
 
@@ -37,7 +47,9 @@ Skrällarna blir mindre och mindre, rond för rond
 
 ### Ansikten
 
-Visa hur det fungerar.
+Här kan man klicka på ett namn och se hur den personen ser ut i två dimensioner.
+Man kan dessutom träna upp sin förmåga att känna igen dessa spelare.
+I båda riktningarna, dvs namn till bild och bild till namn.
 
 ### Presentation av nya deltagare
 T ex första schackklubb och årtal. (Klippan 1967)  
