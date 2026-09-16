@@ -72,6 +72,8 @@ I den tekniska Kommissionen ingår bl a Roberto Ricca (JaVaFo closed Java) och O
 Det finns fler motorer, t ex Bierema Boyz Programming, bbp (C++) och det är denna som nu används av medlemssystemet.  
 
 Jag anser att all kod i samband med turneringar och motorer bör vara öppen.  
+(Jmf Linux, Stockfish, Lichess, krypton osv)
+
 Nu är den slutna JaVaFo utbytt mot den öppna bbp, vilket är alldeles utmärkt.  
 
 ### Mobiltelefonerna!
