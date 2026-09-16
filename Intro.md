@@ -54,7 +54,7 @@ I båda riktningarna, dvs namn till bild och bild till namn.
 ### Presentation av nya deltagare
 
 T ex första schackklubb och årtal. (Klippan 1967)  
-
+```
 * Mikael Näslund
 * Ivan Franchuk
 * Valeri Ivanyuhin
@@ -71,5 +71,5 @@ T ex första schackklubb och årtal. (Klippan 1967)
 * Stefan Bäcklin
 * Anders Hillbur
 * Jan Karlsson
-
+```
 ### Mobiltelefonerna!
