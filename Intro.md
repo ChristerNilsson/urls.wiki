@@ -30,11 +30,11 @@ Det beror på beslut fattade av FIDE:s Tekniska Kommission (visa)
 Ett beslut som är aktuellt är att ändra frirondens värde från ett till en halv.
 Det var en sådan mismatch som orsakade den felaktiga lottningen.
 
-I den tekniska Kommissionen ingår bl a Roberto Ricca (JaVaFo closed Java) och Otto Milvang (Gacruz open, python)
-Det finns fler motorer, t ex Bierema Boyz Programming, bbp (C++) och det är denna som nu används
+I den tekniska Kommissionen ingår bl a Roberto Ricca (JaVaFo closed Java) och Otto Milvang (Gacruz open, python)  
+Det finns fler motorer, t ex Bierema Boyz Programming, bbp (C++) och det är denna som nu används av medlemssystemet.  
 
-Jag anser att all kod i samband med turneringar och motorer bör vara öppen.
-Nu är den slutna JaVaFo utbytt mot den öppna bbp, vilket är alldeles utmärkt.
+Jag anser att all kod i samband med turneringar och motorer bör vara öppen.  
+Nu är den slutna JaVaFo utbytt mot den öppna bbp, vilket är alldeles utmärkt.  
 
 ### Lottningstidpunkt
 
@@ -42,16 +42,17 @@ Vi går tillbaks till torsdag kvällar 23.59
 
 ### Förra rondens skräll
 
-Stefan Lind 159 elos.
-Skrällarna blir mindre och mindre, rond för rond
+Stefan Lind 159 elos.  
+Skrällarna blir mindre och mindre, rond för rond  
 
 ### Ansikten
 
-Här kan man klicka på ett namn och se hur den personen ser ut i två dimensioner.
-Man kan dessutom träna upp sin förmåga att känna igen dessa spelare.
-I båda riktningarna, dvs namn till bild och bild till namn.
+Här kan man klicka på ett namn och se hur den personen ser ut i två dimensioner.  
+Man kan dessutom träna upp sin förmåga att känna igen dessa spelare.  
+I båda riktningarna, dvs namn till bild och bild till namn.  
 
 ### Presentation av nya deltagare
+
 T ex första schackklubb och årtal. (Klippan 1967)  
 
 * Mikael Näslund
@@ -71,3 +72,4 @@ T ex första schackklubb och årtal. (Klippan 1967)
 * Anders Hillbur
 * Jan Karlsson
 
+### Mobiltelefonerna!
