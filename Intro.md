@@ -3,7 +3,7 @@ Kan någon agera domare idag?
 
 ### Lottningstidpunkt
 
-Vi går tillbaks till torsdag kvällar 23.59
+Vi går tillbaks till torsdag kvällar 23.59. 
 Begäran om personlig frirond ska ske före 11.00 torsdagar och gäller ronder minst en vecka senare.
 
 ### Förra rondens skräll
