@@ -47,11 +47,11 @@ När jag kontrollerade detta upptäckte jag dessutom att Bele Ullmark skulle få
 
 Peter Halvarsson var programmeraren som konstaterade att min felrapport var korrekt.  
 Han letade upp felet genom att se vad lottningsmotorn spottade ur sig.  
-Han visste inte exakt vad som orsakade den felaktiga lottningen utan bytte ut hela motorn för att spara tid.  
-(Det visade sig senare att det bara vara fläktremmen som var trasig)  
+Han visste inte exakt vad som orsakade den felaktiga lottningen utan gjorde ett hjärtbyte för att spara tid.  
+(Det visade sig senare att det bara var nageltrång)  
 På fredagen stod det klart att man kunde slippa problemet genom att byta ut hela schweizermotorn.  
 Under lördagen och söndagen testades detta på tusentals turneringar.  
-Och på söndagkvällen genomfördes bytet och ni fick mitt mail 23:59.  
+Och på söndagkvällen genomfördes bytet publikt och ni fick mitt mail 23:59.  
 
 * Lottningsprogrammet består av två delar
    * det man ser (skärmen) 
