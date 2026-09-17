@@ -1,5 +1,5 @@
 Telefonnummer till Thomas Axelsson.  
-Kan någon agera domare idag?
+Bo Ländin tar över som domare idag. Björn har hantverkare hemma.
 
 ### Lottningstidpunkt
 
