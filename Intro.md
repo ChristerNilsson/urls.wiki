@@ -1,3 +1,6 @@
+Telefonnummer till Thomas Axelsson
+Kan någon agera domare idag?
+
 ### Lottningstidpunkt
 
 Vi går tillbaks till torsdag kvällar 23.59
