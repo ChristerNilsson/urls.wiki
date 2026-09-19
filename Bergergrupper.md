@@ -21,8 +21,8 @@ Långpartier behöver inte denna lathund.
   * **Spara**
 
 * **Lägg till flera deltagare**
-* Klicka in de du vill ha, t ex 21 stycken (6+6+9)
-* **Spara**
+  * Klicka in de du vill ha, t ex 21 stycken (6+6+9)
+  * **Spara**
 
 * Pricka av deltagare: Markera alla som Närvarande
 * **Dela upp gruppen**
