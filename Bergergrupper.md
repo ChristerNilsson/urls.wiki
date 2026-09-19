@@ -1,8 +1,10 @@
 LATHUND
 
-(Gör detta i den gröna Testmiljön första gången)
+Denna lathund är avsedd att hantera Snabb och Blixt med Bergergrupper lottade med medlemssystemet.  
+Långpartier behöver inte denna lathund.  
 
 * Logga in på medlemssystemet
+  * Gör detta i den gröna Testmiljön första gången
 
 * Turneringar | Skapa turnering
   * Namn: 2026 SEP 
@@ -30,9 +32,9 @@ LATHUND
 * Byt namn på alla X_1, X_2, X_3, X_4 till A,B,C,D
 * Tag bort den tomma gruppen 
 
-* För varje grupp
+* För varje bergergrupp
 
-  * Lotta grupperna
+  * Lotta gruppen
     * Lottning 
     * Lotta nästa rond
     * Slumpa? Ja
@@ -44,3 +46,8 @@ LATHUND
     * Stäng fliken
     * Stäng fliken
 
+Bergergrupperna blir nu självgående och klarar sig med penna och den utskrivna lottningen.  
+Eventuellt kan man ge dem en tom berger-blankett om de är intresserade av ställningen kontinuerligt.  
+Resultaten matas in i datorn först när turneringen är klar.  
+
+Den eventuella Schweizergruppen hanteras på sedvanligt sätt.  
