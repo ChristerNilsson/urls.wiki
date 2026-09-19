@@ -5,12 +5,12 @@
 * [[Omarchy]]
 * [Spel](https://github.com/ChristerNilsson/ubuntu/wiki/Spel)
 * Schack
+  * [Bookmarklets](https://christernilsson.github.io/2026/141-Score-Bookmarklet)
   * [Bildbanken](https://bildbanken.schack.se)
   * [Bildportalen](https://christernilsson.github.io/Bildportalen/) [ToDo](BildPortalen-ToDo)
   * [FairPair](https://fairpair.se) [FairPair BETA](https://christernilsson.github.io/2025/035-FairPair/)
   * [Hugo](https://christernilsson.github.io/HugoLabServer/)
   * [Performance Calculator](https://christernilsson.github.io/HugoLabServer/klubben/medlemmar/christer-nilsson/performance_calculator/)
   * [SRS](https://www.seniorschackstockholm.se/) [Torsdagar](SrS-Torsdagar) [[Onsdagar]]
-  * [Tasaselo](https://shakki.net/tasaselo/)
   * [[WebPortalen-ToDo]]
   * [[Porträtt]]
