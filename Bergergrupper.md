@@ -7,13 +7,15 @@ Långpartier behöver inte denna lathund.
   * Gör detta i den gröna Testmiljön första gången
 
 * **Turneringar** | **Skapa turnering**
-  * Namn: 2026 SEP 
+  * Namn: Bergergrupper
+  * Antal ronder: 5
   * Startdatum: 2026-09-19
   * Slutdatum:  2026-09-19
+  * Byt Långparti till Snabbschack, för varje rond
   * **Spara**
 
-* **Lägg till grupp**
-  * Namn: TEMP
+* Ändra Klass/Divisionsuppgifter
+  * Namn: Grupp
   * Antal ronder: 5
   * Rankingalgoritm: Snabb-ELO om saknas Långparti sen Blixt
   * Lottningssystem: Berger
@@ -21,20 +23,20 @@ Långpartier behöver inte denna lathund.
   * **Spara**
 
 * **Lägg till flera deltagare**
-  * Klicka in de du vill ha, t ex 21 stycken (6+6+9)
+  * Klicka in de du vill ha, t ex 21 stycken (6+6+9) (Tab Mellanslag)
   * **Spara**
 
 * Pricka av deltagare: Markera alla som Närvarande
 * **Dela upp gruppen**
 * Byt alla Monrad => Berger
   * (Ignorera att Ratingtalen ej stämmer. De gäller Långpartier)
-* Dela upp grupper
+* [Dela upp grupper]
 * Byt namn på grupperna
   * X_1 => A
   * X_2 => B
   * X_3 => C
   * X_4 => D
-* Tag bort den tomma gruppen TEMP
+* Tag bort den tomma gruppen Grupp [Tag bort]
 
 * För varje bergergrupp
 
