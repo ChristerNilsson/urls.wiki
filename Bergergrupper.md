@@ -53,5 +53,6 @@ Långpartier behöver inte denna lathund.
 Bergergrupperna blir nu självgående och klarar sig med penna och den utskrivna lottningen.  
 Eventuellt kan man ge dem en tom berger-blankett om de är intresserade av ställningen kontinuerligt.  
 Resultaten matas in i datorn först när turneringen är klar.  
+Har tävlingsledaren tid över kan han mata in resultat efter varje rond.  
 
 Den eventuella Schweizergruppen hanteras på sedvanligt sätt.  
