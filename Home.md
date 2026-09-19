@@ -5,7 +5,7 @@
 * [[Omarchy]]
 * [Spel](https://github.com/ChristerNilsson/ubuntu/wiki/Spel)
 * Schack
-  * [Bookmarklets](https://christernilsson.github.io/2026/141-Score-Bookmarklet)
+  * [Bookmarklets](https://github.com/ChristerNilsson/2026/tree/main/141-Score-Bookmarklet)
   * [Bildbanken](https://bildbanken.schack.se)
   * [Bildportalen](https://christernilsson.github.io/Bildportalen/) [ToDo](BildPortalen-ToDo)
   * [FairPair](https://fairpair.se) [FairPair BETA](https://christernilsson.github.io/2025/035-FairPair/)
