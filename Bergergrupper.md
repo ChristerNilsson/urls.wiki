@@ -6,16 +6,22 @@ Långpartier behöver inte denna lathund.
 * Logga in på medlemssystemet
   * Gör detta i den gröna Testmiljön första gången
 
-* **Turneringar** | **Skapa turnering**
+* **Turneringar** | **Skapa turnering** (1)
   * Namn: Bergergrupper
-  * Antal ronder: 5
   * Startdatum: 2026-09-19
   * Slutdatum:  2026-09-19
+  * Antal ronder: 5
+  * [Nästa] [Nästa]
   * Byt Långparti till Snabbschack, för varje rond
   * **Spara**
 
-* Ändra Klass/Divisionsuppgifter
+* Klicka på näst sista nivån (2)
+  * Ändra klass/divisionsuppgifter
   * Namn: Grupp
+  * [Spara]
+* Klicka på lägsta nivån (3)
+  * Ändra gruppuppgifter
+  * Namn: ALLA
   * Antal ronder: 5
   * Rankingalgoritm: Snabb-ELO om saknas Långparti sen Blixt
   * Lottningssystem: Berger
