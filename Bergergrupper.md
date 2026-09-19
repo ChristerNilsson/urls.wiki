@@ -64,3 +64,5 @@ Resultaten matas in i datorn först när turneringen är klar.
 Har tävlingsledaren tid över kan han mata in resultat efter varje rond.  
 
 Den eventuella Schweizergruppen hanteras på sedvanligt sätt.  
+
+[[BergerExperiment]]
