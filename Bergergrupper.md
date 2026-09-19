@@ -6,7 +6,7 @@ Långpartier behöver inte denna lathund.
 * Logga in på medlemssystemet
   * Gör detta i den gröna Testmiljön första gången
 
-* Turneringar | Skapa turnering
+* **Turneringar** | **Skapa turnering**
   * Namn: 2026 SEP 
   * Startdatum: 2026-09-19
   * Slutdatum:  2026-09-19
