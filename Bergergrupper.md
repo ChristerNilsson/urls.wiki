@@ -12,8 +12,7 @@ Långpartier behöver inte denna lathund.
   * Slutdatum:  2026-09-19
   * Antal ronder: 5
   * [Nästa] [Nästa]
-  * Byt Långparti till Snabbschack, för varje rond
-  * **Spara**
+  * Byt Långparti till Snabbschack, för varje rond genom att klicka på Långparti
 
 * Klicka på näst sista nivån (2)
   * Ändra klass/divisionsuppgifter
@@ -32,17 +31,18 @@ Långpartier behöver inte denna lathund.
   * Klicka in de du vill ha, t ex 21 stycken (6+6+9) (Tab Mellanslag)
   * **Spara**
 
-* Pricka av deltagare: Markera alla som Närvarande
+* [Pricka av deltagare]
+  * Markera alla som Närvarande
 * **Dela upp gruppen**
-* Byt alla Monrad => Berger
   * (Ignorera att Ratingtalen ej stämmer. De gäller Långpartier)
-* [Dela upp grupper]
+  * Byt alla Monrad => Berger
+  * [Dela upp grupper]
 * Byt namn på grupperna
-  * X_1 => A
-  * X_2 => B
-  * X_3 => C
-  * X_4 => D
-* Tag bort den tomma gruppen Grupp [Tag bort]
+  * X_1 => A Antal ronder: 5 [Spara]
+  * X_2 => B Antal ronder: 5 [Spara]
+  * X_3 => C Antal ronder: 5 [Spara]
+  * X_4 => D Antal ronder: 5 [Spara]
+* Tag bort den tomma gruppen ALLA [Tag bort]
 
 * För varje bergergrupp
 
@@ -52,7 +52,7 @@ Långpartier behöver inte denna lathund.
     * Slumpa? Ja
 
   * Skapa utskrift 
-    * **Visa publik sida**
+    * [Visa publik sida]
     * Kör Bookmarklet berger-table
     * Skriv ut lottningen för alla ronderna för denna grupp
     * Stäng fliken
