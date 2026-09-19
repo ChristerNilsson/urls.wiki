@@ -13,7 +13,7 @@ Långpartier behöver inte denna lathund.
   * **Spara**
 
 * **Lägg till grupp**
-  * Namn: Alla
+  * Namn: TEMP
   * Antal ronder: 5
   * Rankingalgoritm: Snabb-ELO om saknas Långparti sen Blixt
   * Lottningssystem: Berger
@@ -29,8 +29,12 @@ Långpartier behöver inte denna lathund.
 * Byt alla Monrad => Berger
   * (Ignorera att Ratingtalen ej stämmer. De gäller Långpartier)
 * Dela upp grupper
-* Byt namn på alla X_1, X_2, X_3, X_4 till A,B,C,D
-* Tag bort den tomma gruppen 
+* Byt namn på grupperna
+  * X_1 => A
+  * X_2 => B
+  * X_3 => C
+  * X_4 => D
+* Tag bort den tomma gruppen TEMP
 
 * För varje bergergrupp
 
