@@ -10,22 +10,22 @@ Långpartier behöver inte denna lathund.
   * Namn: 2026 SEP 
   * Startdatum: 2026-09-19
   * Slutdatum:  2026-09-19
-  * [Spara]
+  * **Spara**
 
-* Lägg till grupp
+* **Lägg till grupp**
   * Namn: Alla
   * Antal ronder: 5
   * Rankingalgoritm: Snabb-ELO om saknas Långparti sen Blixt
   * Lottningssystem: Berger
   * Gruppuppdelningsstorlek: 6
-  * [Spara]
+  * **Spara**
 
-[Lägg till flera deltagare]
+* **Lägg till flera deltagare**
 * Klicka in de du vill ha, t ex 21 stycken (6+6+9)
-* [Spara]
+* **Spara**
 
 * Pricka av deltagare: Markera alla som Närvarande
-* Dela upp gruppen
+* **Dela upp gruppen**
 * Byt alla Monrad => Berger
   * (Ignorera att Ratingtalen ej stämmer. De gäller Långpartier)
 * Dela upp grupper
@@ -35,12 +35,12 @@ Långpartier behöver inte denna lathund.
 * För varje bergergrupp
 
   * Lotta gruppen
-    * Lottning 
-    * Lotta nästa rond
+    * **Lottning**
+    * **Lotta nästa rond**
     * Slumpa? Ja
 
   * Skapa utskrift 
-    * Visa publik sida
+    * **Visa publik sida**
     * Kör Bookmarklet berger-table
     * Skriv ut lottningen för alla ronderna för denna grupp
     * Stäng fliken
