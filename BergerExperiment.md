@@ -53,4 +53,5 @@ FairPair - Maximering (Syftet är maximera antalet nollor som får rating)
 
 Två utjämnade Bergergrupper är en bättre lösning.
 Varje grupp får fem ratade och sex oratade.
+Alla möter alla och de ratade får sex partier mot ratade.
 ```
