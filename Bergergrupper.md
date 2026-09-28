@@ -1,5 +1,3 @@
-LATHUND
-
 Denna lathund är avsedd att hantera Snabb och Blixt med Bergergrupper lottade med medlemssystemet.  
 Långpartier behöver inte denna lathund.  
 
