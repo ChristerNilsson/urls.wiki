@@ -15,3 +15,4 @@
   * [SRS](https://www.seniorschackstockholm.se/) [Torsdagar](SrS-Torsdagar) [[Onsdagar]]
   * [[WebPortalen-ToDo]]
   * [[Porträtt]]
+  * [[Protokoll]]
