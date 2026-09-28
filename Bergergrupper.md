@@ -9,13 +9,13 @@ Långpartier behöver inte denna lathund.
   * Startdatum: 2026-09-19
   * Slutdatum:  2026-09-19
   * Antal ronder: 5
-  * [Nästa] [Nästa]
+  * **Nästa** **Nästa**
   * Byt Långparti till Snabbschack, för varje rond genom att klicka på Långparti
 
 * Klicka på näst sista nivån (2)
   * Ändra klass/divisionsuppgifter
   * Namn: Grupp
-  * [Spara]
+  * **Spara**
 * Klicka på lägsta nivån (3)
   * Ändra gruppuppgifter
   * Namn: ALLA
@@ -28,18 +28,18 @@ Långpartier behöver inte denna lathund.
   * Klicka in de du vill ha, t ex 21 stycken (6+6+9) (Tab Mellanslag)
   * **Spara**
 
-* [Pricka av deltagare]
+* **Pricka av deltagare**
   * Markera alla som Närvarande
 * **Dela upp gruppen**
   * (Ignorera att Ratingtalen ej stämmer. De gäller Långpartier)
   * Byt alla Monrad => Berger
-  * [Dela upp grupper]
+  * **Dela upp grupper**
 * Byt namn på grupperna
-  * X_1 => A Antal ronder: 5 [Spara]
-  * X_2 => B Antal ronder: 5 [Spara]
-  * X_3 => C Antal ronder: 5 [Spara]
-  * X_4 => D Antal ronder: 5 [Spara]
-* Tag bort den tomma gruppen ALLA [Tag bort]
+  * X_1 => A Antal ronder: 5 **Spara**
+  * X_2 => B Antal ronder: 5 **Spara**
+  * X_3 => C Antal ronder: 5 **Spara**
+  * X_4 => D Antal ronder: 5 **Spara**
+* Tag bort den tomma gruppen ALLA **Tag bort**
 
 * För varje bergergrupp
 
