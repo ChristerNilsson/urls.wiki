@@ -13,11 +13,11 @@ Långpartier behöver inte denna lathund.
   * Byt Långparti till Snabbschack, för varje rond genom att klicka på Långparti
 
 * Klicka på näst sista nivån (2)
-  * Ändra klass/divisionsuppgifter
+  * **Ändra klass/divisionsuppgifter**
   * Namn: Grupp
   * **Spara**
 * Klicka på lägsta nivån (3)
-  * Ändra gruppuppgifter
+  * **Ändra gruppuppgifter**
   * Namn: ALLA
   * Rankingalgoritm: Snabb-ELO om saknas Långparti sen Blixt
   * Lottningssystem: Berger
