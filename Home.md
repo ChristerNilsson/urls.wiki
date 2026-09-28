@@ -12,7 +12,7 @@
   * [FairPair](https://fairpair.se) [FairPair BETA](https://christernilsson.github.io/2025/035-FairPair/)
   * [Hugo](https://christernilsson.github.io/HugoLabServer/)
   * [Performance Calculator](https://christernilsson.github.io/HugoLabServer/klubben/medlemmar/christer-nilsson/performance_calculator/)
-  * [[Porträtt]]
   * [[Protokoll]]
+  * [[Roterade skärmar]]
   * [SRS](https://www.seniorschackstockholm.se/) [Torsdagar](SrS-Torsdagar) [[Onsdagar]]
   * [[WebPortalen-ToDo]]
