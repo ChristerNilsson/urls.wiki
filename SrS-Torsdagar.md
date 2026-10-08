@@ -41,19 +41,14 @@ Detta gäller member.chess.se
 3. Placera ut skyltarna enligt bordslistan. Obs Vit-Svart
 4. Ställ klockorna på #17
 5. Flytta Stolov. Klocka 1:30 - 1:45
-6. Flytta Ornstein
 
 ### Arbetsgång
 
 1. Mata in resultat
 2. Ange personliga frironder (0.5p)
-3. Utskrift av Ställning 
-4. Före lottning: sätt resultat = tendens
-5. Exkludera spelare med personlig frirond
-6. Lottning
-7. Efter lottning: sätt resultat = Empty
-8. Utskrift av Bordslista
-
+3. Exkludera spelare som hoppat av
+4. Lottning
+5. Utskrift av Ställning + Bordslista
 
 * **Lottning** 
   * **Registrera ½ poäng w.o.** (fungerar bara med FIDE-schweizer)
@@ -63,28 +58,10 @@ Detta gäller member.chess.se
 
 ### Personlig frirond 
 
-
-
 ½ poäng delas ut efter att ronden spelats.  
 Max två frironder per spelare.  
 Orsak behöver ej anges.  
 Sista två ronderna accepteras Personlig frirond ej.  
-
-### Uppskjutna partier
-
-R = Rond  
-B = Bord  
- 
-|R|B |Vit        |Svart      |Res|
-|-|-:|-          |-          |:-:|
-
-Resultat: Uppskjutet. 
-Tendens: alltid remi för båda  
-Versaler: Spelaren som initierade uppskjutandet  
-Efter verkligt parti: Byt Uppskjutet mot det verkliga resultatet.  
-Acceptabel orsak: Huvudsakligen sjukdom. Domaren avgör.
-
-(Printa Bordlista och Ställning **efter att** tendensen nollställts)
 
 ## Inledning
 
