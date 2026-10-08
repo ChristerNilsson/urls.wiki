@@ -36,8 +36,8 @@ Detta gäller member.chess.se
 
 ### Dukning
 
-1. Sortera skyltarna enligt bordslistan
-  1. Splittra skyltarna på sista siffran i elo.
+1. Sortera skyltarna enligt bordslistan  
+    Splittra skyltarna på sista siffran i elo.
 2. Lägg ut bordsnummer
 3. Placera ut skyltarna enligt bordslistan. Obs Vit-Svart
 4. Ställ klockorna på #17
