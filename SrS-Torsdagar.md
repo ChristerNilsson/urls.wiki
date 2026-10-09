@@ -6,6 +6,8 @@ Detta gäller member.chess.se
 
 [[Lathund för deltagaren]]
 
+[[Varför protokoll?]]
+
 [[Varför bordsnummer?]]
 
 [[Varför namnskyltar?]]
