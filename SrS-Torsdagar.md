@@ -4,6 +4,12 @@ Detta gäller member.chess.se
 
 [[Intro]]
 
+[[Lathund för deltagaren]]
+
+[[Varför bordsnummer?]]
+
+[[Varför namnskyltar?]]
+
 [Face Recognition](https://christernilsson.github.io/2026/138-FaceRecognition)
 
 ### To Do
