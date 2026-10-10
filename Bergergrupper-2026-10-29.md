@@ -22,6 +22,6 @@ Helge Bergström
 Mikael Helin
 Bo Ländin
 Svante Wedin
-Christer Nilsson ? (mailade Tapio 10 okt)
+Christer Nilsson 716556 1786911 (mailade Tapio 10 okt)
 ```
 
