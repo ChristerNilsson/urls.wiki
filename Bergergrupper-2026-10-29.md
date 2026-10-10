@@ -1,3 +1,7 @@
+# Todo
+
+* Splittra gruppen
+
 Domare
 ```
 Björn Löwgren
