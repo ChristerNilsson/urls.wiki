@@ -2,6 +2,14 @@
 
 * Splittra gruppen
 
+### Tre ronder
+30 + 10 = 40  
+40 * 6 = 240  
+
+### Fem ronder
+20 + 5 = 30  
+25 * 5 * 2 = 250  
+
 #### Domare
 ```
 Björn Löwgren
