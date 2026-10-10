@@ -2,7 +2,7 @@
 
 * Splittra gruppen
 
-Domare
+# Domare
 ```
 Björn Löwgren
 Mikael Näslund
