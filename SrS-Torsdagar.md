@@ -14,6 +14,8 @@ Detta gäller member.chess.se
 
 [Face Recognition](https://christernilsson.github.io/2026/138-FaceRecognition)
 
+[[Bergergrupper]]
+
 ### To Do
 
 * [x] Är lokalen bokad?
