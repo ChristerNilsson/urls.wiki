@@ -16,6 +16,8 @@ Detta gäller member.chess.se
 
 [[Bergergrupper]]
 
+[[Bergergrupper 2026-10-29]]
+
 ### To Do
 
 * [x] Är lokalen bokad?
