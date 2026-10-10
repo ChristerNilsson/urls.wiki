@@ -9,7 +9,7 @@
 ### Splittra gruppen
 
 Tre ronder: (30 + 10) * 3 * 2 = 240   
-Fem ronder: (20 + 5) * 5 * 2 = 250  
+Fem ronder: (15 + 10) * 5 * 2 = 250  
 
 #### Domare
 ```
