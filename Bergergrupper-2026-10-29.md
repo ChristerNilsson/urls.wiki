@@ -1,10 +1,8 @@
-### Todo
-
-* Splittra gruppen
-
 ### Utskick
 [ ] 2026-10-15  
 [ ] 2026-10-22  
+
+### Splittra gruppen
 
 ### Tre ronder
 30 + 10 = 40  
