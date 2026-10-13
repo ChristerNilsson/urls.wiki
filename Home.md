@@ -14,5 +14,6 @@
   * [Performance Calculator](https://christernilsson.github.io/HugoLabServer/klubben/medlemmar/christer-nilsson/performance_calculator/)
   * [[Protokoll]]
   * [[Roterade skärmar]]
+  * [Chess Tree](https://christernilsson.github.io/2026/155-chess-tree/)
   * [SRS](https://www.seniorschackstockholm.se/) [Torsdagar](SrS-Torsdagar) [[Onsdagar]]
   * [[WebPortalen-ToDo]]
