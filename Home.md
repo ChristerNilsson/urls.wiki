@@ -1,5 +1,6 @@
 * Schack
   * [SRS](https://www.seniorschackstockholm.se/) [Torsdagar](SrS-Torsdagar) [[Onsdagar]]
+  * [Sällskapet](https://resultat.schack.se/ShowTournamentServlet?id=19286)
   * [Performance Calculator](https://christernilsson.github.io/HugoLabServer/klubben/medlemmar/christer-nilsson/performance_calculator/)
   * [[Bergergrupper]]
   * [Bildbanken](https://bildbanken.schack.se)
