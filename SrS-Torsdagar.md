@@ -33,7 +33,7 @@ Detta gäller member.chess.se
 
 ### Länkar
 
-* [Inbjudan](https://docs.google.com/document/d/1MkWG_mYFsEaM56QURX9sF2JKdAGltOsQVXhWHjLOiuk/edit?tab=t.0)
+* [Inbjudan](https://docs.google.com/document/d/1p6IkbHjX2yoIPOymp13Npvi-diLYSc6UbBGzr1O7ZOs/edit?usp=sharing)
 * [Tävlingsbestämmelser och Regler](https://docs.google.com/document/d/1c2vmudvoaHLwTkRY6XhEzb8LbMN4BLTZo2D8q8IEvQ0/edit?tab=t.0#heading=h.urokafajpdi9)
 * [Anmälan](https://member.schack.se/turnering/7071/anmalan)
 * [Anmälda](https://member.schack.se/ShowTournamentServlet?id=19069)
