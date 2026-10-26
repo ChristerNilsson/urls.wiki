@@ -1,6 +1,11 @@
 Detta gäller member.chess.se
 
-[Personlig frirond](https://docs.google.com/spreadsheets/d/1evcU0Gjg3z0RSEq91L2DClSDxlj3jUqN2DexjxHdtXY/edit?usp=sharing)
+* [Personlig frirond](https://docs.google.com/spreadsheets/d/1evcU0Gjg3z0RSEq91L2DClSDxlj3jUqN2DexjxHdtXY/edit?usp=sharing)
+* [Anmälan](https://member.schack.se/turnering/7071/anmalan)
+* [Inbjudan](https://docs.google.com/document/d/1p6IkbHjX2yoIPOymp13Npvi-diLYSc6UbBGzr1O7ZOs/edit?usp=sharing)
+* [Anmälda](https://member.schack.se/ShowTournamentServlet?id=19069)
+* [Deltagarlista (för deltagarna)](https://docs.google.com/spreadsheets/d/1a0WsZ3VMIfdtGnJ8je8hE8GKW1EL8oZxtDBgjDTUghI/edit?gid=1744888930#gid=1744888930)
+
 
 [[Intro]]
 
@@ -33,10 +38,7 @@ Detta gäller member.chess.se
 
 ### Länkar
 
-* [Inbjudan](https://docs.google.com/document/d/1p6IkbHjX2yoIPOymp13Npvi-diLYSc6UbBGzr1O7ZOs/edit?usp=sharing)
 * [Tävlingsbestämmelser och Regler](https://docs.google.com/document/d/1c2vmudvoaHLwTkRY6XhEzb8LbMN4BLTZo2D8q8IEvQ0/edit?tab=t.0#heading=h.urokafajpdi9)
-* [Anmälan](https://member.schack.se/turnering/7071/anmalan)
-* [Anmälda](https://member.schack.se/ShowTournamentServlet?id=19069)
 
 ### Tag med till Salongerna
 
@@ -95,8 +97,6 @@ Skriv ut Ställning och Bordslista
 ### Google Sheets
 
 [Excel: Ordna turnering](https://docs.google.com/spreadsheets/d/1nN1lvE0DtTPAjAJgLc3COxFrvk2XUoPD/edit?gid=1119122091#gid=1119122091)
-
-[Deltagarlista (för deltagarna)](https://docs.google.com/spreadsheets/d/1a0WsZ3VMIfdtGnJ8je8hE8GKW1EL8oZxtDBgjDTUghI/edit?gid=1744888930#gid=1744888930)
 
 [Deltagarlista (för ledarna)](https://docs.google.com/spreadsheets/d/1Sl9-PBjsJ-vhOB6BLbXhPSB_GdNzLPDzUgQySkccxi4/edit?gid=1744888930#gid=1744888930)
 
