@@ -4,8 +4,7 @@ Detta gäller member.chess.se
 * [Anmälan](https://member.schack.se/turnering/7071/anmalan)
 * [Inbjudan](https://docs.google.com/document/d/1p6IkbHjX2yoIPOymp13Npvi-diLYSc6UbBGzr1O7ZOs/edit?usp=sharing)
 * [Anmälda](https://member.schack.se/ShowTournamentServlet?id=19069)
-* [Deltagarlista (för deltagarna)](https://docs.google.com/spreadsheets/d/1a0WsZ3VMIfdtGnJ8je8hE8GKW1EL8oZxtDBgjDTUghI/edit?gid=1744888930#gid=1744888930)
-
+* [Deltagarlista](https://docs.google.com/spreadsheets/d/1a0WsZ3VMIfdtGnJ8je8hE8GKW1EL8oZxtDBgjDTUghI/edit?gid=1744888930#gid=1744888930)
 
 [[Intro]]
 
