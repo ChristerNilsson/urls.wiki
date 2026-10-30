@@ -1,6 +1,6 @@
 [Inbjudan](https://docs.google.com/document/d/1p6IkbHjX2yoIPOymp13Npvi-diLYSc6UbBGzr1O7ZOs/edit?tab=t.0)  
 [Anmälan](https://member.schack.se/turnering/7328/anmalan)  
-[Anmälda](https://member.schack.se/ShowTournamentServlet?id=19535)  
+[Resultat](https://member.schack.se/ShowTournamentServlet?id=19668)  
 
 ### Utskick
 [ ] 2026-10-15  
