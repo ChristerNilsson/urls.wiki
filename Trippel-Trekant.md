@@ -1,3 +1,4 @@
   * [Placering](https://christernilsson.github.io/2026/162-trippel-trekant/)
-  * [Blankett](https://christernilsson.github.io/2026/162-trippel-trekant/trippel-trekant.pdf)
+  * [Resultat](https://christernilsson.github.io/2026/162-trippel-trekant/trippel-trekant.pdf)
+  * [Bordsbokstäver](https://christernilsson.github.io/2026/162-trippel-trekant/trippel-trekant.html)
 
