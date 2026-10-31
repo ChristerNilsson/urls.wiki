@@ -13,7 +13,7 @@
   * [Chess Tree](https://christernilsson.github.io/2026/155-chess-tree/)
   * [Coordinates](https://christernilsson.github.io/2026/157-board-coordinates/)
   * [[WebPortalen-ToDo]]
-  * [Trippel Trekant](https://christernilsson.github.io/2026/162-trippel-trekant/Trippel_Trekant.pdf)
+  * [[Trippel Trekant]]
 * [ChatGPT](https://chatgpt.com/)
 * [Github](https://github.com/ChristerNilsson)
 * [Kalkylator](https://christernilsson.github.io/2023-008-Kalkyl/)
