@@ -14,6 +14,7 @@
   * [Coordinates](https://christernilsson.github.io/2026/157-board-coordinates/)
   * [[WebPortalen-ToDo]]
   * [[Trippel Trekant]]
+  * [[Manualer]]
 * [ChatGPT](https://chatgpt.com/)
 * [Github](https://github.com/ChristerNilsson)
 * [Kalkylator](https://christernilsson.github.io/2023-008-Kalkyl/)
