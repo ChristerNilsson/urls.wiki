@@ -16,6 +16,7 @@
   * [[Trippel Trekant]]
   * [[Manualer]]
   * [CirkelBerger](https://christernilsson.github.io/2026/163-berger-bordsnummer/)
+* [Google](https://www.google.com/)
 * [ChatGPT](https://chatgpt.com/)
 * [Github](https://github.com/ChristerNilsson)
 * [Kalkylator](https://christernilsson.github.io/2023-008-Kalkyl/)
