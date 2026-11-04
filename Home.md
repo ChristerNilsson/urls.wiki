@@ -16,6 +16,7 @@
   * [[Trippel Trekant]]
   * [[Manualer]]
   * [CirkelBerger](https://christernilsson.github.io/2026/163-berger-bordsnummer/)
+  * [Time Matrix](https://christernilsson.github.io/2026/165-time-matrix)
 * [Google](https://www.google.com/)
 * [ChatGPT](https://chatgpt.com/)
 * [Github](https://github.com/ChristerNilsson)
