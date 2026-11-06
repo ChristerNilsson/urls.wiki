@@ -1,3 +1,7 @@
+* [gmail](https://mail.google.com)
+* [Google](https://www.google.com/)
+* [ChatGPT](https://chatgpt.com/)
+* [Github](https://github.com/ChristerNilsson)
 * Schack
   * [SRS](https://www.seniorschackstockholm.se/) [Torsdagar](SrS-Torsdagar) [[Onsdagar]]
   * [Sällskapet](https://resultat.schack.se/ShowTournamentServlet?id=19286)
@@ -17,9 +21,6 @@
   * [[Manualer]]
   * [CirkelBerger](https://christernilsson.github.io/2026/163-berger-bordsnummer/)
   * [Time Matrix](https://christernilsson.github.io/2026/165-time-matrix)
-* [Google](https://www.google.com/)
-* [ChatGPT](https://chatgpt.com/)
-* [Github](https://github.com/ChristerNilsson)
 * [Kalkylator](https://christernilsson.github.io/2023-008-Kalkyl/)
 * [Kompass](https://christernilsson.github.io/2026/135-gpskarta/)
 * [[Omarchy]]
