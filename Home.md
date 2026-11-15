@@ -21,7 +21,7 @@
   * [[Manualer]]
   * [CirkelBerger](https://christernilsson.github.io/2026/163-berger-bordsnummer/)
   * [Time Matrix](https://christernilsson.github.io/2026/165-time-matrix)
-  * [Syszygy](https://syzygy-tables.info/)
+  * [Syzygy](https://syzygy-tables.info/) [Syzygy-Trainer](https://christernilsson.github.io/2026/169-syzygy-trainer/index.html)
 * [Kalkylator](https://christernilsson.github.io/2023-008-Kalkyl/)
 * [Kompass](https://christernilsson.github.io/2026/135-gpskarta/)
 * [[Omarchy]]
