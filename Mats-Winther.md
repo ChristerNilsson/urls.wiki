@@ -1,28 +1,28 @@
 [RBT-tournamentsystem](https://mats-winther.github.io/RBT-tournamentsystem.htm)
 
-[berger-eng.htm](https://mats-winther.github.io/berger-eng.htm
+[berger-eng](https://mats-winther.github.io/berger-eng.htm)
 
-[berger-swiss.htm](https://mats-winther.github.io/berger-swiss.htm
+[berger-swiss](https://mats-winther.github.io/berger-swiss.htm)
 
-[berger.htm](https://mats-winther.github.io/berger.htm
+[berger](https://mats-winther.github.io/berger.htm)
 
-[club-swiss.htm](https://mats-winther.github.io/club-swiss.htm
+[club-swiss](https://mats-winther.github.io/club-swiss.htm)
 
-[fide-burstein-eng.htm](https://mats-winther.github.io/fide-burstein-eng.htm
+[fide-burstein-eng](https://mats-winther.github.io/fide-burstein-eng.htm)
 
-[fide-dubov-eng.htm](https://mats-winther.github.io/fide-dubov-eng.htm
+[fide-dubov-eng](https://mats-winther.github.io/fide-dubov-eng.htm)
 
-[fide-dutch.htm](https://mats-winther.github.io/fide-dutch.htm
+[fide-dutch](https://mats-winther.github.io/fide-dutch.htm)
 
-[fide-lim-eng.htm](https://mats-winther.github.io/fide-lim-eng.htm
+[fide-lim-eng](https://mats-winther.github.io/fide-lim-eng.htm)
 
-[klubbschweizer.htm](https://mats-winther.github.io/klubbschweizer.htm
+[klubbschweizer](https://mats-winther.github.io/klubbschweizer.htm)
 
-[monrad-eng.htm](https://mats-winther.github.io/monrad-eng.htm
+[monrad-eng](https://mats-winther.github.io/monrad-eng.htm)
 
-[norwegian-monrad.htm](https://mats-winther.github.io/norwegian-monrad.htm
+[norwegian-monrad](https://mats-winther.github.io/norwegian-monrad.htm)
 
-[scheveningen-eng.htm](https://mats-winther.github.io/scheveningen-eng.htm
+[scheveningen-eng](https://mats-winther.github.io/scheveningen-eng.htm)
 
-[swiss-eng.htm](https://mats-winther.github.io/swiss-eng.htm
+[swiss-eng](https://mats-winther.github.io/swiss-eng.htm)
 
