@@ -6,6 +6,7 @@ Upp till fyra parallella Berger om 3-16 spelare
 Berger-grupper med n=6 eller n=8 + schweizer som sista grupp
 
 [club-swiss](https://mats-winther.github.io/club-swiss.htm)  
+Schweizer, fast inte exakt lika med FIDE:s regler
 
 [fide-burstein-eng](https://mats-winther.github.io/fide-burstein-eng.htm)  
 
