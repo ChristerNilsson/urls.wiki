@@ -1,4 +1,4 @@
-[RBT-tournamentsystem](https://mats-winther.github.io/RBT-tournamentsystem.htm)
+[RBT-tournamentsystem](https://mats-winther.github.io/RBT-tournamentsystem)
 
 [](https://mats-winther.github.io/berger-eng.htm
 
