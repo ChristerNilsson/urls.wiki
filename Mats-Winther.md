@@ -1,4 +1,6 @@
+
 [berger-eng](https://mats-winther.github.io/berger-eng.htm)
+Upp till fyra parallella Berger om 3-16 spelare
 
 [berger-swiss](https://mats-winther.github.io/berger-swiss.htm)
 
