@@ -3,6 +3,7 @@
 Upp till fyra parallella Berger om 3-16 spelare
 
 [berger-swiss](https://mats-winther.github.io/berger-swiss.htm)  
+Berger-grupper med n=6 eller n=8 + schweizer som sista grupp
 
 [club-swiss](https://mats-winther.github.io/club-swiss.htm)  
 
