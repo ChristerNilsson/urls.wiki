@@ -25,4 +25,5 @@ Schweizer, fast inte exakt lika med FIDE:s regler
 [scheveningen-eng](https://mats-winther.github.io/scheveningen-eng.htm)  
 
 [swiss-eng](https://mats-winther.github.io/swiss-eng.htm)  
+Accelererad Schweizer. A mot B, C mot D
 
