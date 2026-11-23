@@ -1,6 +1,8 @@
 Denna lathund är avsedd att hantera Snabb och Blixt med Bergergrupper lottade med medlemssystemet.  
 Långpartier behöver inte denna lathund.  
 
+[Utskrift av bordsnummer, typ A1 osv](https://christernilsson.github.io/2026/172-bordsnummer-grupper/)
+
 * Logga in på medlemssystemet
   * Gör detta i den gröna Testmiljön första gången
 
