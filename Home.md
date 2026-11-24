@@ -23,6 +23,7 @@
   * [Time Matrix](https://christernilsson.github.io/2026/165-time-matrix)
   * [Syzygy](https://syzygy-tables.info/) [Syzygy-Trainer](https://christernilsson.github.io/2026/169-syzygy-trainer/index.html)
   * [[Mats Winther]]
+  * [PostEval](https://christernilsson.github.io/2026/173-post-eval)
 * [Kalkylator](https://christernilsson.github.io/2023-008-Kalkyl/)
 * [Kompass](https://christernilsson.github.io/2026/135-gpskarta/)
 * [[Omarchy]]
