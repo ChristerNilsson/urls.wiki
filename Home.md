@@ -24,6 +24,7 @@
   * [Syzygy](https://syzygy-tables.info/) [Syzygy-Trainer](https://christernilsson.github.io/2026/169-syzygy-trainer/index.html)
   * [[Mats Winther]]
   * [PostEval](https://christernilsson.github.io/2026/173-post-eval)
+  * [Diplom](https://christernilsson.github.io/2026/176-diplom/index.html)
 * [Kalkylator](https://christernilsson.github.io/2023-008-Kalkyl/)
 * [Kompass](https://christernilsson.github.io/2026/135-gpskarta/)
 * [[Omarchy]]
