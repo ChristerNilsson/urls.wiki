@@ -3,6 +3,7 @@
 * [ChatGPT](https://chatgpt.com/)
 * [Github](https://github.com/ChristerNilsson)
 * Schack
+  * [FeedBackSchack](https://christernilsson.github.io/2026/177-FeedbackSchack)
   * [SRS](https://www.seniorschackstockholm.se/) [Torsdagar](SrS-Torsdagar) [[Onsdagar]]
   * [Sällskapet](https://resultat.schack.se/ShowTournamentServlet?id=19286)
   * [Performance Calculator](https://christernilsson.github.io/HugoLabServer/klubben/medlemmar/christer-nilsson/performance_calculator/)
